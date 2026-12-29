@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep03",
+ "order": 3,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Eleştiri",
+ "titleAr": "الانتقاد",
+ "durationSeconds": 1364.78,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33529957,
+   "sha256": "d6de81b492dfb0b4beba76874273cc8aab7a3aa34c8d0ba9ea072923250be73e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23009620,
+   "sha256": "f8b1f7d767381a76b69def1d463068de5d67a56fccfaaca514cf3bb42ba532de"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18362628,
+   "sha256": "87cec6b9bf87e2b81b5ce2db16c9f886aedc577cfacbdaf2a85f167cd9918190"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 301,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 301,
+  "ver": "76ea44b4",
+  "prefix": "tr-c1-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 31466,
+ "arVttSha256": "692e7e31632161a355485b8c2a9a212b099965db80b253690404b7973f578791",
+ "arabicLatinLines": []
+}
