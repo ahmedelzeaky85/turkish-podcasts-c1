@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep16",
+ "order": 16,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Mülakat",
+ "titleAr": "مقابلة العمل",
+ "durationSeconds": 1357.81,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33629300,
+   "sha256": "182e868b2596df480f82ab35710fa79477e3769ca8e06a893ef8fe7d8c03a406"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22953181,
+   "sha256": "919850eace6b73a7bc1b0aefb741cb94830c431853754d7738a61038703b9061"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18128319,
+   "sha256": "c71e88f9b8e0ceb8a7da0c9dda12a45e1ce860da939859cec7e555a8b0c9fc23"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 342,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 342,
+  "ver": "755cbb1a",
+  "prefix": "tr-c1-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 31600,
+ "arVttSha256": "e7c31394b3a4d7100a214480662edd3b16de3628a6b819c16a1a6dc0521b19bb",
+ "arabicLatinLines": []
+}
