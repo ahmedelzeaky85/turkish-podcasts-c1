@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep09",
+ "order": 9,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Terfi",
+ "titleAr": "الترقية",
+ "durationSeconds": 1418.74,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 35146099,
+   "sha256": "7c1f9cc208397db34155bcc283b0fb9150341224390b5b8f97e0a81a9107e630"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23888200,
+   "sha256": "67782e41d9221cf63a4d4bf8ba7a258e6974d83a7837d043aaf313e4b5469e7a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18975259,
+   "sha256": "f0354f0d573988f075b82725b5483e0ae0b6652927f406c65e9aa191eef79935"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 345,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 345,
+  "ver": "9bafb8b0",
+  "prefix": "tr-c1-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 33603,
+ "arVttSha256": "9b10962834060f5dfd27f6bdc409ef20e595de45aef12754d587b8e259290027",
+ "arabicLatinLines": []
+}
