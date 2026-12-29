@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep13",
+ "order": 13,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Geri Dönüş",
+ "titleAr": "العودة",
+ "durationSeconds": 1393.05,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 34899997,
+   "sha256": "2cacb945e01616e741d662a9853d7a1af93434105b609ae512329bd4bc7d97a6"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23649316,
+   "sha256": "cdf3fd5ea58565660136a93c30961f31988730844c50013109f90616835aab77"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18671765,
+   "sha256": "c51b1855884f5d9b145070afcd26c077f3c7cbd33355d130f328a2b8d612dab2"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 342,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 342,
+  "ver": "44326180",
+  "prefix": "tr-c1-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 31882,
+ "arVttSha256": "28e01df32c979e60cad628bfefa958f1b2c098ac99dc55212e223d2093d23f28",
+ "arabicLatinLines": []
+}
