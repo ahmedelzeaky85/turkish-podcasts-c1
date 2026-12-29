@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep10",
+ "order": 10,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "İlk Duyuru",
+ "titleAr": "الإعلان الأول",
+ "durationSeconds": 1407.27,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 34906943,
+   "sha256": "576a9688cb6822463785e6d315136afbda3d3d98756c67ff01167fe53587502c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23772870,
+   "sha256": "09211df3d074f32e40f53e4d641faa1d588c34ff8d4362e93ff4c0118a3fd291"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18842882,
+   "sha256": "3fe224b0b7283f8b18cf42e26f6f24579dcdbddcbd845b025249bb990e09303e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 340,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 340,
+  "ver": "13c6773a",
+  "prefix": "tr-c1-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 33201,
+ "arVttSha256": "6695b060f34bed7cec01534c1e76a7d529f46bb6c31098a4220913bfaf23f41c",
+ "arabicLatinLines": []
+}
