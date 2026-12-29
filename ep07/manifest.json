@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep07",
+ "order": 7,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Ret",
+ "titleAr": "الرفض",
+ "durationSeconds": 1435.11,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 35164645,
+   "sha256": "535d58403ec6abfd48067b7918a8c07592b88fc49dd838b46702abb4ecd78229"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24048898,
+   "sha256": "33eb9ef46b12ba3dc7186a9bec88e2693ea67467d20b3ea5ba48cb1e0bda80d9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 19224977,
+   "sha256": "c107666f83f8280d74590cc46638cb2ca5e1a539368d80bc1b4939597086cbb5"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 336,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 336,
+  "ver": "3f9fa44b",
+  "prefix": "tr-c1-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 32874,
+ "arVttSha256": "0df0e84283c2b1d4aeaa5bc64a5bb2df9175c3dea23a96aed315ef4c9eef0ccd",
+ "arabicLatinLines": []
+}
