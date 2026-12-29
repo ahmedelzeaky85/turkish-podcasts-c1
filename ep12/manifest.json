@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep12",
+ "order": 12,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Yurt Dışında",
+ "titleAr": "في الخارج",
+ "durationSeconds": 1409.13,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 34748415,
+   "sha256": "abb7b5fb3099569694db2bb40e7064b392224cc6cccdb2b99a7d427bc3e94128"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23797217,
+   "sha256": "4faece5aefe8a336a47af9a47842a7260d98d3592c00b3a85f82fabb44e0d221"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18834728,
+   "sha256": "8e835a258158b57f29fa73ba8f7ae7b0341c31d587bbfa082c86bfd6e2721c13"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 342,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 342,
+  "ver": "56ea582e",
+  "prefix": "tr-c1-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 32274,
+ "arVttSha256": "12f7592ad6118e6b94cb156b30f719b125972b5e552e64ef20404c05a92012fc",
+ "arabicLatinLines": []
+}

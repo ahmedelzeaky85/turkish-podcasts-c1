@@ -1,0 +1,2770 @@
+{
+ "id": "tr-c1-ep12",
+ "kind": "podcast",
+ "level": "C1",
+ "order": 12,
+ "titleEn": "Yurt Dışında",
+ "titleAr": "في الخارج",
+ "productionStatus": "ready",
+ "voiceRevision": "tr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1409.13,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Elif",
+   "en": "Herkese merhaba ve «Türkçe Kolay»a tekrar hoş geldiniz. Türkçeyi adım adım öğreten podcast.",
+   "ar": "مرحباً بعودتكم إلى «توركجه كولاي»، البودكاست الذي يعلّمكم التركية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Elif",
+   "en": "Bu, beşinci seviye, on ikinci bölüm.",
+   "ar": "هذا هو المستوى المتقدم الأول، الحلقة الثانية عشرة.",
+   "start": 7.31,
+   "end": 10.83
+  },
+  {
+   "n": 3,
+   "speaker": "Elif",
+   "en": "Bu bölümde Kerem ilk kez yurt dışına, bir müşteri toplantısına gidiyor: üç gün, iki toplantı ve tek kelime bilmediği bir dil.",
+   "ar": "في هذه الحلقة يسافر كريم للمرة الأولى إلى الخارج لاجتماع مع عميل: ثلاثة أيام، واجتماعان، ولغة لا يعرف منها كلمة.",
+   "start": 11.18,
+   "end": 21.22
+  },
+  {
+   "n": 4,
+   "speaker": "Elif",
+   "en": "C1'de yurt dışında en değerli cümle en kısa cümledir.",
+   "ar": "في المستوى المتقدم الأول، أغلى جملة في الخارج هي أقصر جملة.",
+   "start": 21.57,
+   "end": 26.69
+  },
+  {
+   "n": 5,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlıyoruz.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 27.04,
+   "end": 29.44
+  },
+  {
+   "n": 6,
+   "speaker": "Elif",
+   "en": "Önce konuşmayı dinleyin, sonra bir daha dinleyin ve yüksek sesle tekrar edin.",
+   "ar": "استمعوا إلى المحادثة أولاً، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 29.79,
+   "end": 36.71
+  },
+  {
+   "n": 7,
+   "speaker": "Elif",
+   "en": "Hikâye üç bölümden oluşuyor. Her bölümden sonra önemli cümleleri tekrar ediyorum.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 37.06,
+   "end": 43.54
+  },
+  {
+   "n": 8,
+   "speaker": "Elif",
+   "en": "Sonunda on cümle tekrar ediyoruz ve siz yüksek sesle cevap veriyorsunuz.",
+   "ar": "وفي النهاية نراجع عشر جمل، وأنتم تجيبون بصوت عالٍ.",
+   "start": 43.89,
+   "end": 49.53
+  },
+  {
+   "n": 9,
+   "speaker": "Elif",
+   "en": "Hazır mısınız? Başlayalım.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.53,
+   "end": 52.89
+  },
+  {
+   "n": 10,
+   "speaker": "Elif",
+   "en": "Birinci bölüm: uçuş.",
+   "ar": "الجزء الأولى: الرحلة.",
+   "start": 53.89,
+   "end": 56.29
+  },
+  {
+   "n": 11,
+   "speaker": "Kerem",
+   "en": "Yarın yurt dışına gidiyorum; müşteri toplantısı var.",
+   "ar": "غداً أسافر إلى الخارج؛ هناك اجتماع مع عميل.",
+   "start": 56.64,
+   "end": 60.12
+  },
+  {
+   "n": 12,
+   "speaker": "Elif",
+   "en": "Hangi ülkeye?",
+   "ar": "إلى أي بلد؟",
+   "start": 60.47,
+   "end": 61.95
+  },
+  {
+   "n": 13,
+   "speaker": "Kerem",
+   "en": "Adını doğru telaffuz edemediğim bir ülkeye.",
+   "ar": "إلى بلد لا أستطيع نطق اسمه صحيحاً.",
+   "start": 62.3,
+   "end": 65.98
+  },
+  {
+   "n": 14,
+   "speaker": "Elif",
+   "en": "Dillerini biliyor musun?",
+   "ar": "أتعرف لغتهم؟",
+   "start": 66.33,
+   "end": 68.45
+  },
+  {
+   "n": 15,
+   "speaker": "Kerem",
+   "en": "Tek kelime bilmiyorum.",
+   "ar": "لا أعرف كلمة واحدة.",
+   "start": 68.8,
+   "end": 70.4
+  },
+  {
+   "n": 16,
+   "speaker": "Elif",
+   "en": "Bunu ne zaman fark ettin?",
+   "ar": "ومتى أدركت هذا؟",
+   "start": 70.75,
+   "end": 72.79
+  },
+  {
+   "n": 17,
+   "speaker": "Kerem",
+   "en": "Uçakta, kemer ışığı sönünce.",
+   "ar": "في الطائرة، حين انطفأ ضوء الحزام.",
+   "start": 73.14,
+   "end": 76.38
+  },
+  {
+   "n": 18,
+   "speaker": "Elif",
+   "en": "Neden o an?",
+   "ar": "ولماذا في تلك اللحظة؟",
+   "start": 76.73,
+   "end": 78.41
+  },
+  {
+   "n": 19,
+   "speaker": "Kerem",
+   "en": "Çünkü hostes bir şey sordu ve ben gülümsedim.",
+   "ar": "لأن المضيفة سألت شيئاً فابتسمت فقط.",
+   "start": 78.76,
+   "end": 82.0
+  },
+  {
+   "n": 20,
+   "speaker": "Elif",
+   "en": "Ne sordu?",
+   "ar": "وماذا سألت؟",
+   "start": 82.35,
+   "end": 83.67
+  },
+  {
+   "n": 21,
+   "speaker": "Kerem",
+   "en": "Bilmiyorum; ve gülümsemem cevap değildi.",
+   "ar": "لا أعرف؛ وابتسامتي لم تكن جواباً.",
+   "start": 84.02,
+   "end": 87.46
+  },
+  {
+   "n": 22,
+   "speaker": "Elif",
+   "en": "Peki planın ne?",
+   "ar": "وما خطتك؟",
+   "start": 87.81,
+   "end": 89.61
+  },
+  {
+   "n": 23,
+   "speaker": "Kerem",
+   "en": "Toplantıda tercüman olacak.",
+   "ar": "سيكون معي مترجم في الاجتماع.",
+   "start": 89.96,
+   "end": 92.24
+  },
+  {
+   "n": 24,
+   "speaker": "Elif",
+   "en": "Toplantı dışında?",
+   "ar": "وخارج الاجتماع؟",
+   "start": 92.59,
+   "end": 94.19
+  },
+  {
+   "n": 25,
+   "speaker": "Kerem",
+   "en": "Toplantı dışında yalnızım.",
+   "ar": "خارج الاجتماع أكون وحدي.",
+   "start": 94.54,
+   "end": 96.94
+  },
+  {
+   "n": 26,
+   "speaker": "Elif",
+   "en": "Otelde, takside, lokantada.",
+   "ar": "في الفندق، وفي التاكسي، وفي المطعم.",
+   "start": 97.29,
+   "end": 101.21
+  },
+  {
+   "n": 27,
+   "speaker": "Kerem",
+   "en": "Evet; ve buralarda tercüman yok.",
+   "ar": "نعم؛ وفي هذه الأماكن لا مترجم.",
+   "start": 101.56,
+   "end": 104.88
+  },
+  {
+   "n": 28,
+   "speaker": "Elif",
+   "en": "Kaç gün kalacaksın?",
+   "ar": "وكم يوماً ستبقى؟",
+   "start": 105.23,
+   "end": 107.07
+  },
+  {
+   "n": 29,
+   "speaker": "Kerem",
+   "en": "Üç gün.",
+   "ar": "ثلاثة أيام.",
+   "start": 107.42,
+   "end": 108.46
+  },
+  {
+   "n": 30,
+   "speaker": "Elif",
+   "en": "Üç gün için kaç cümle gerekir?",
+   "ar": "وكم جملة تحتاج لثلاثة أيام؟",
+   "start": 108.81,
+   "end": 111.21
+  },
+  {
+   "n": 31,
+   "speaker": "Kerem",
+   "en": "Bilmiyorum; ama on cümle yeter herhalde.",
+   "ar": "لا أعرف؛ لكن عشر جمل تكفي على ما أظن.",
+   "start": 111.56,
+   "end": 114.96
+  },
+  {
+   "n": 32,
+   "speaker": "Elif",
+   "en": "Yanlış. Beş cümle yeter, ama doğru beş cümle.",
+   "ar": "خطأ. خمس جمل تكفي، لكن خمساً صحيحة.",
+   "start": 115.31,
+   "end": 119.99
+  },
+  {
+   "n": 33,
+   "speaker": "Kerem",
+   "en": "Hangileri?",
+   "ar": "وأيها؟",
+   "start": 120.34,
+   "end": 121.5
+  },
+  {
+   "n": 34,
+   "speaker": "Elif",
+   "en": "Teşekkür, rica, özür, soru, ve «anlamadım».",
+   "ar": "الشكر، والرجاء، والاعتذار، والسؤال، و«لم أفهم».",
+   "start": 121.85,
+   "end": 129.01
+  },
+  {
+   "n": 35,
+   "speaker": "Kerem",
+   "en": "«Anlamadım» en önemlisi galiba.",
+   "ar": "«لم أفهم» هي الأهم على ما يبدو.",
+   "start": 129.36,
+   "end": 131.96
+  },
+  {
+   "n": 36,
+   "speaker": "Elif",
+   "en": "En önemlisi; çünkü susmak yerine söylenir.",
+   "ar": "هي الأهم؛ لأنها تُقال بدل الصمت.",
+   "start": 132.31,
+   "end": 136.11
+  },
+  {
+   "n": 37,
+   "speaker": "Kerem",
+   "en": "Susmak neden kötü?",
+   "ar": "ولماذا الصمت سيئ؟",
+   "start": 136.46,
+   "end": 138.54
+  },
+  {
+   "n": 38,
+   "speaker": "Elif",
+   "en": "Çünkü karşı taraf suskunluğu kabalık sanır.",
+   "ar": "لأن الطرف الآخر يظن الصمت فظاظة.",
+   "start": 138.89,
+   "end": 142.57
+  },
+  {
+   "n": 39,
+   "speaker": "Kerem",
+   "en": "Ama ben kaba değilim, sadece bilmiyorum.",
+   "ar": "لكنني لست فظاً، أنا فقط لا أعرف.",
+   "start": 142.92,
+   "end": 146.6
+  },
+  {
+   "n": 40,
+   "speaker": "Elif",
+   "en": "Bunu söylemek zorundasın; bilmek zorunda değilsin.",
+   "ar": "عليك أن تقول هذا؛ لا أن تعرف.",
+   "start": 146.95,
+   "end": 151.35
+  },
+  {
+   "n": 41,
+   "speaker": "Kerem",
+   "en": "Bunu hiç düşünmemiştim.",
+   "ar": "لم أفكر في هذا قط.",
+   "start": 151.7,
+   "end": 153.98
+  },
+  {
+   "n": 42,
+   "speaker": "Elif",
+   "en": "Şimdi düşün; ve cümleyi ezberle.",
+   "ar": "فكّر الآن؛ واحفظ الجملة.",
+   "start": 154.33,
+   "end": 157.81
+  },
+  {
+   "n": 43,
+   "speaker": "Kerem",
+   "en": "Tercüman toplantıda ne yapacak?",
+   "ar": "وماذا سيفعل المترجم في الاجتماع؟",
+   "start": 158.16,
+   "end": 160.84
+  },
+  {
+   "n": 44,
+   "speaker": "Elif",
+   "en": "Senin yerine konuşmayacak, senin sözünü taşıyacak.",
+   "ar": "لن يتكلم بدلاً منك، بل سينقل كلامك.",
+   "start": 161.19,
+   "end": 165.67
+  },
+  {
+   "n": 45,
+   "speaker": "Kerem",
+   "en": "Farkı ne?",
+   "ar": "وما الفرق؟",
+   "start": 166.02,
+   "end": 167.06
+  },
+  {
+   "n": 46,
+   "speaker": "Elif",
+   "en": "Fark şu: cümle senin, kelime onun.",
+   "ar": "الفرق: الجملة لك، والكلمة له.",
+   "start": 167.41,
+   "end": 171.29
+  },
+  {
+   "n": 47,
+   "speaker": "Kerem",
+   "en": "Bu iyi bir kural mı?",
+   "ar": "أهذه قاعدة جيدة؟",
+   "start": 171.64,
+   "end": 173.92
+  },
+  {
+   "n": 48,
+   "speaker": "Elif",
+   "en": "En iyi kural; yoksa toplantı onun toplantısı olur.",
+   "ar": "أفضل قاعدة؛ وإلا صار الاجتماع اجتماعه.",
+   "start": 174.27,
+   "end": 178.75
+  },
+  {
+   "n": 49,
+   "speaker": "Kerem",
+   "en": "Nasıl engellerim?",
+   "ar": "وكيف أمنع ذلك؟",
+   "start": 179.1,
+   "end": 180.82
+  },
+  {
+   "n": 50,
+   "speaker": "Elif",
+   "en": "Kısa cümle kur, sonra dur; tercüman beklesin.",
+   "ar": "كوّن جملة قصيرة ثم توقف؛ وليكن المترجم هو من ينتظر.",
+   "start": 181.17,
+   "end": 185.41
+  },
+  {
+   "n": 51,
+   "speaker": "Kerem",
+   "en": "Uzun cümle kurarsam?",
+   "ar": "وإن كوّنت جملة طويلة؟",
+   "start": 185.76,
+   "end": 187.84
+  },
+  {
+   "n": 52,
+   "speaker": "Elif",
+   "en": "O zaman tercüman özetler, ve özet senin cümlen olmaz.",
+   "ar": "حينها يلخص المترجم، والملخص ليس جملتك.",
+   "start": 188.19,
+   "end": 193.43
+  },
+  {
+   "n": 53,
+   "speaker": "Kerem",
+   "en": "Peki şaka yapabilir miyim?",
+   "ar": "وهل أستطيع أن أمزح؟",
+   "start": 193.78,
+   "end": 196.18
+  },
+  {
+   "n": 54,
+   "speaker": "Elif",
+   "en": "Yapabilirsin; ama şakanın çevrilebilir olması gerek.",
+   "ar": "تستطيع؛ لكن يجب أن تكون النكتة قابلة للترجمة.",
+   "start": 196.53,
+   "end": 200.49
+  },
+  {
+   "n": 55,
+   "speaker": "Kerem",
+   "en": "Şakalar çevrilmez ki.",
+   "ar": "النكات لا تُترجم.",
+   "start": 200.84,
+   "end": 202.72
+  },
+  {
+   "n": 56,
+   "speaker": "Elif",
+   "en": "O yüzden toplantıda şaka risklidir.",
+   "ar": "لذلك النكتة في الاجتماع مخاطرة.",
+   "start": 203.07,
+   "end": 206.23
+  },
+  {
+   "n": 57,
+   "speaker": "Kerem",
+   "en": "Ama buz kırmak gerek.",
+   "ar": "لكن لا بد من كسر الجليد.",
+   "start": 206.58,
+   "end": 208.58
+  },
+  {
+   "n": 58,
+   "speaker": "Elif",
+   "en": "Buzu şakayla değil, soruyla kır.",
+   "ar": "اكسر الجليد بسؤال لا بنكتة.",
+   "start": 208.93,
+   "end": 211.81
+  },
+  {
+   "n": 59,
+   "speaker": "Kerem",
+   "en": "Nasıl bir soru?",
+   "ar": "وأي سؤال؟",
+   "start": 212.16,
+   "end": 213.72
+  },
+  {
+   "n": 60,
+   "speaker": "Elif",
+   "en": "Onların işiyle ilgili, cevabı kolay bir soru.",
+   "ar": "سؤال عن عملهم، جوابه سهل.",
+   "start": 214.07,
+   "end": 218.27
+  },
+  {
+   "n": 61,
+   "speaker": "Kerem",
+   "en": "Bu bana da iyi gelir.",
+   "ar": "هذا مفيد لي أيضاً.",
+   "start": 218.62,
+   "end": 220.5
+  },
+  {
+   "n": 62,
+   "speaker": "Elif",
+   "en": "Sana çok iyi gelir; çünkü dinlerken rahatlarsın.",
+   "ar": "مفيد لك جداً؛ لأنك ترتاح وأنت تسمع.",
+   "start": 220.85,
+   "end": 224.69
+  },
+  {
+   "n": 63,
+   "speaker": "Kerem",
+   "en": "Peki yemek?",
+   "ar": "وماذا عن الطعام؟",
+   "start": 225.04,
+   "end": 226.64
+  },
+  {
+   "n": 64,
+   "speaker": "Elif",
+   "en": "Yemek ne olacak?",
+   "ar": "وماذا في الطعام؟",
+   "start": 226.99,
+   "end": 228.99
+  },
+  {
+   "n": 65,
+   "speaker": "Kerem",
+   "en": "Menüyü okuyamayacağım.",
+   "ar": "لن أستطيع قراءة القائمة.",
+   "start": 229.34,
+   "end": 231.1
+  },
+  {
+   "n": 66,
+   "speaker": "Elif",
+   "en": "O zaman ne istediğini tarif et, adını söyleme.",
+   "ar": "حينها صف ما تريد، ولا تقل اسمه.",
+   "start": 231.45,
+   "end": 235.33
+  },
+  {
+   "n": 67,
+   "speaker": "Kerem",
+   "en": "Nasıl tarif ederim?",
+   "ar": "وكيف أصفه؟",
+   "start": 235.68,
+   "end": 237.84
+  },
+  {
+   "n": 68,
+   "speaker": "Elif",
+   "en": "«Et», «balık», «sebze» ve «acı değil» yeter.",
+   "ar": "«لحم»، و«سمك»، و«خضار»، و«ليس حاراً» تكفي.",
+   "start": 238.19,
+   "end": 243.27
+  },
+  {
+   "n": 69,
+   "speaker": "Kerem",
+   "en": "«Acı değil» çok işime yarar.",
+   "ar": "«ليس حاراً» ستكون مفيدة جداً.",
+   "start": 243.62,
+   "end": 245.94
+  },
+  {
+   "n": 70,
+   "speaker": "Elif",
+   "en": "Bir de «alerjim var» cümlesini öğren.",
+   "ar": "وتعلّم أيضاً جملة «عندي حساسية».",
+   "start": 246.29,
+   "end": 249.69
+  },
+  {
+   "n": 71,
+   "speaker": "Kerem",
+   "en": "Bu ciddi bir cümle.",
+   "ar": "هذه جملة خطيرة.",
+   "start": 250.04,
+   "end": 252.4
+  },
+  {
+   "n": 72,
+   "speaker": "Elif",
+   "en": "En ciddisi; ve en yanlış anlaşılanı.",
+   "ar": "أخطرها؛ وأكثرها عرضة لسوء الفهم.",
+   "start": 252.75,
+   "end": 256.43
+  },
+  {
+   "n": 73,
+   "speaker": "Kerem",
+   "en": "Yazılı göstermek daha iyi olmaz mı?",
+   "ar": "ألا يكون أفضل أن أعرضها مكتوبة؟",
+   "start": 256.78,
+   "end": 259.5
+  },
+  {
+   "n": 74,
+   "speaker": "Elif",
+   "en": "Olur; telefonunda hazır dursun.",
+   "ar": "نعم؛ فلتكن جاهزة في هاتفك.",
+   "start": 259.85,
+   "end": 262.25
+  },
+  {
+   "n": 75,
+   "speaker": "Kerem",
+   "en": "Otelde neye dikkat ederim?",
+   "ar": "وإلامَ أنتبه في الفندق؟",
+   "start": 262.6,
+   "end": 264.8
+  },
+  {
+   "n": 76,
+   "speaker": "Elif",
+   "en": "Odayı görmeden imza atma.",
+   "ar": "لا توقّع قبل أن ترى الغرفة.",
+   "start": 265.15,
+   "end": 268.11
+  },
+  {
+   "n": 77,
+   "speaker": "Kerem",
+   "en": "Bu her yerde geçerli.",
+   "ar": "هذا صحيح في كل مكان.",
+   "start": 268.46,
+   "end": 270.78
+  },
+  {
+   "n": 78,
+   "speaker": "Elif",
+   "en": "Her yerde geçerli, ama dilini bilmediğin yerde daha çok.",
+   "ar": "صحيح في كل مكان، وأكثر حيث لا تعرف اللغة.",
+   "start": 271.13,
+   "end": 275.45
+  },
+  {
+   "n": 79,
+   "speaker": "Kerem",
+   "en": "Taksi?",
+   "ar": "والتاكسي؟",
+   "start": 275.8,
+   "end": 276.92
+  },
+  {
+   "n": 80,
+   "speaker": "Elif",
+   "en": "Adresi yazılı göster, ve fiyatı baştan sor.",
+   "ar": "اعرض العنوان مكتوباً، واسأل عن السعر أولاً.",
+   "start": 277.27,
+   "end": 281.87
+  },
+  {
+   "n": 81,
+   "speaker": "Kerem",
+   "en": "Anlamazlarsa?",
+   "ar": "وإن لم يفهموا؟",
+   "start": 282.22,
+   "end": 283.74
+  },
+  {
+   "n": 82,
+   "speaker": "Elif",
+   "en": "Anlamadıklarını yüzlerinden anlarsın; o zaman yaz.",
+   "ar": "ستعرف من وجوههم أنهم لم يفهموا؛ حينها اكتب.",
+   "start": 284.09,
+   "end": 288.57
+  },
+  {
+   "n": 83,
+   "speaker": "Kerem",
+   "en": "Yarın sabah ne yapacağım?",
+   "ar": "وماذا سأفعل صباح الغد؟",
+   "start": 288.92,
+   "end": 290.96
+  },
+  {
+   "n": 84,
+   "speaker": "Elif",
+   "en": "Uçakta beş cümleyi yüksek sesle tekrar edeceksin.",
+   "ar": "في الطائرة ستكرر الجمل الخمس بصوت عالٍ.",
+   "start": 291.31,
+   "end": 296.03
+  },
+  {
+   "n": 85,
+   "speaker": "Kerem",
+   "en": "Yolcular bakmaz mı?",
+   "ar": "ألن ينظر الركاب؟",
+   "start": 296.38,
+   "end": 298.18
+  },
+  {
+   "n": 86,
+   "speaker": "Elif",
+   "en": "Bakarlar; ama sen üç gün sonra onların ülkesinde olacaksın.",
+   "ar": "سينظرون؛ لكنك بعد ثلاثة أيام ستكون في بلدهم.",
+   "start": 298.53,
+   "end": 303.53
+  },
+  {
+   "n": 87,
+   "speaker": "Kerem",
+   "en": "Haklısın; utanmak pahalı.",
+   "ar": "معك حق؛ الخجل مكلف.",
+   "start": 303.88,
+   "end": 307.16
+  },
+  {
+   "n": 88,
+   "speaker": "Elif",
+   "en": "Utanç bedava değil; ama cehalet daha pahalı.",
+   "ar": "الخجل ليس مجانياً؛ لكن الجهل أغلى.",
+   "start": 307.51,
+   "end": 311.95
+  },
+  {
+   "n": 89,
+   "speaker": "Elif",
+   "en": "Birinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الأولى.",
+   "start": 312.95,
+   "end": 315.43
+  },
+  {
+   "n": 90,
+   "speaker": "Elif",
+   "en": "Kerem yurt dışına gidiyor: üç gün, iki toplantı, ve tek kelime bilmediği bir dil.",
+   "ar": "كريم يسافر إلى الخارج: ثلاثة أيام، واجتماعان، ولغة لا يعرف منها كلمة.",
+   "start": 315.78,
+   "end": 322.66
+  },
+  {
+   "n": 91,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem yurt dışına gidiyor: üç gün, iki toplantı, ve tek kelime bilmediği bir dil.",
+   "ar": "مرة أخرى: كريم يسافر إلى الخارج: ثلاثة أيام، واجتماعان، ولغة لا يعرف منها كلمة.",
+   "start": 323.01,
+   "end": 330.73
+  },
+  {
+   "n": 92,
+   "speaker": "Elif",
+   "en": "Toplantıda tercüman var; otelde, takside ve lokantada yok.",
+   "ar": "في الاجتماع مترجم؛ وفي الفندق والتاكسي والمطعم لا.",
+   "start": 331.08,
+   "end": 336.44
+  },
+  {
+   "n": 93,
+   "speaker": "Elif",
+   "en": "Bir daha: Toplantıda tercüman var; otelde, takside ve lokantada yok.",
+   "ar": "مرة أخرى: في الاجتماع مترجم؛ وفي الفندق والتاكسي والمطعم لا.",
+   "start": 336.79,
+   "end": 344.91
+  },
+  {
+   "n": 94,
+   "speaker": "Elif",
+   "en": "Beş cümle yeter: teşekkür, rica, özür, soru ve «anlamadım».",
+   "ar": "خمس جمل تكفي: شكر، ورجاء، واعتذار، وسؤال، و«لم أفهم».",
+   "start": 345.26,
+   "end": 351.98
+  },
+  {
+   "n": 95,
+   "speaker": "Elif",
+   "en": "Bir daha: Beş cümle yeter: teşekkür, rica, özür, soru ve «anlamadım».",
+   "ar": "مرة أخرى: خمس جمل تكفي: شكر، ورجاء، واعتذار، وسؤال، و«لم أفهم».",
+   "start": 352.33,
+   "end": 362.05
+  },
+  {
+   "n": 96,
+   "speaker": "Elif",
+   "en": "Tercüman senin yerine konuşmaz, sözünü taşır: cümle senin, kelime onun.",
+   "ar": "المترجم لا يتكلم بدلاً منك بل ينقل كلامك: الجملة لك والكلمة له.",
+   "start": 362.4,
+   "end": 368.76
+  },
+  {
+   "n": 97,
+   "speaker": "Elif",
+   "en": "Bir daha: Tercüman senin yerine konuşmaz, sözünü taşır: cümle senin, kelime onun.",
+   "ar": "مرة أخرى: المترجم لا يتكلم بدلاً منك بل ينقل كلامك: الجملة لك والكلمة له.",
+   "start": 369.11,
+   "end": 377.35
+  },
+  {
+   "n": 98,
+   "speaker": "Elif",
+   "en": "Kısa cümle kur ve dur; uzun cümleyi tercüman özetler.",
+   "ar": "كوّن جملة قصيرة وتوقف؛ الجملة الطويلة يلخصها المترجم.",
+   "start": 377.7,
+   "end": 382.54
+  },
+  {
+   "n": 99,
+   "speaker": "Elif",
+   "en": "Bir daha: Kısa cümle kur ve dur; uzun cümleyi tercüman özetler.",
+   "ar": "مرة أخرى: كوّن جملة قصيرة وتوقف؛ الجملة الطويلة يلخصها المترجم.",
+   "start": 382.89,
+   "end": 388.53
+  },
+  {
+   "n": 100,
+   "speaker": "Elif",
+   "en": "Buz şakayla değil, cevabı kolay bir soruyla kırılır.",
+   "ar": "الجليد يُكسر بسؤال سهل الجواب لا بنكتة.",
+   "start": 388.88,
+   "end": 393.52
+  },
+  {
+   "n": 101,
+   "speaker": "Elif",
+   "en": "Bir daha: Buz şakayla değil, cevabı kolay bir soruyla kırılır.",
+   "ar": "مرة أخرى: الجليد يُكسر بسؤال سهل الجواب لا بنكتة.",
+   "start": 393.87,
+   "end": 399.55
+  },
+  {
+   "n": 102,
+   "speaker": "Elif",
+   "en": "Ikinci bölüm: toplantı.",
+   "ar": "الجزء الثانية: الاجتماع.",
+   "start": 400.55,
+   "end": 403.03
+  },
+  {
+   "n": 103,
+   "speaker": "Elif",
+   "en": "Toplantı nasıl geçti?",
+   "ar": "كيف مضى الاجتماع؟",
+   "start": 403.38,
+   "end": 405.34
+  },
+  {
+   "n": 104,
+   "speaker": "Kerem",
+   "en": "Tercüman iyiydi; ben kötüydüm.",
+   "ar": "كان المترجم جيداً؛ وكنت أنا سيئاً.",
+   "start": 405.69,
+   "end": 408.53
+  },
+  {
+   "n": 105,
+   "speaker": "Elif",
+   "en": "Neden kötüydün?",
+   "ar": "ولماذا كنت سيئاً؟",
+   "start": 408.88,
+   "end": 410.56
+  },
+  {
+   "n": 106,
+   "speaker": "Kerem",
+   "en": "Çünkü uzun cümle kurdum, tercüman özetledi.",
+   "ar": "لأنني كوّنت جملة طويلة، فلخّصها المترجم.",
+   "start": 410.91,
+   "end": 414.71
+  },
+  {
+   "n": 107,
+   "speaker": "Elif",
+   "en": "Ne kaybettin?",
+   "ar": "وماذا خسرت؟",
+   "start": 415.06,
+   "end": 416.66
+  },
+  {
+   "n": 108,
+   "speaker": "Kerem",
+   "en": "Şakayı kaybettim; özet şakayı taşımıyor.",
+   "ar": "خسرت النكتة؛ والملخص لا يحمل نكتة.",
+   "start": 417.01,
+   "end": 420.53
+  },
+  {
+   "n": 109,
+   "speaker": "Elif",
+   "en": "Şaka yapmamanı söylemiştim.",
+   "ar": "كنت قد قلت لك ألا تمزح.",
+   "start": 420.88,
+   "end": 423.2
+  },
+  {
+   "n": 110,
+   "speaker": "Kerem",
+   "en": "Söylemiştin; ama ben dayanamadım.",
+   "ar": "قلت؛ لكنني لم أستطع أن أمنع نفسي.",
+   "start": 423.55,
+   "end": 426.15
+  },
+  {
+   "n": 111,
+   "speaker": "Elif",
+   "en": "Ne oldu?",
+   "ar": "وماذا حدث؟",
+   "start": 426.5,
+   "end": 427.78
+  },
+  {
+   "n": 112,
+   "speaker": "Kerem",
+   "en": "Bir kelimeyi yanlış telaffuz ettim ve oda güldü.",
+   "ar": "نطقت كلمة خطأ فضحكت الغرفة.",
+   "start": 428.13,
+   "end": 432.13
+  },
+  {
+   "n": 113,
+   "speaker": "Elif",
+   "en": "Sana mı güldüler?",
+   "ar": "أضحكوا منك؟",
+   "start": 432.48,
+   "end": 434.16
+  },
+  {
+   "n": 114,
+   "speaker": "Kerem",
+   "en": "Bana güldüler; ve ben de güldüm.",
+   "ar": "ضحكوا مني؛ وضحكت أنا أيضاً.",
+   "start": 434.51,
+   "end": 437.59
+  },
+  {
+   "n": 115,
+   "speaker": "Elif",
+   "en": "Bu iyi miydi?",
+   "ar": "أكان هذا جيداً؟",
+   "start": 437.94,
+   "end": 439.26
+  },
+  {
+   "n": 116,
+   "speaker": "Kerem",
+   "en": "Önce kötü sandım, sonra iyi oldu.",
+   "ar": "ظننته سيئاً أولاً، ثم صار جيداً.",
+   "start": 439.61,
+   "end": 442.61
+  },
+  {
+   "n": 117,
+   "speaker": "Elif",
+   "en": "Nasıl iyi oldu?",
+   "ar": "وكيف صار جيداً؟",
+   "start": 442.96,
+   "end": 444.6
+  },
+  {
+   "n": 118,
+   "speaker": "Kerem",
+   "en": "Çünkü gülünce herkes rahatladı ve sorular geldi.",
+   "ar": "لأن الجميع ارتاحوا حين ضحكوا، ووصلت الأسئلة.",
+   "start": 444.95,
+   "end": 449.51
+  },
+  {
+   "n": 119,
+   "speaker": "Elif",
+   "en": "Bir kelimeyi yanlış söylemek bu kadar etkili mi?",
+   "ar": "أكل هذا التأثير لنطق كلمة خطأ؟",
+   "start": 449.86,
+   "end": 453.98
+  },
+  {
+   "n": 120,
+   "speaker": "Kerem",
+   "en": "Etkili; çünkü mükemmel olmadığımı gösteriyor.",
+   "ar": "له تأثير؛ لأنه يُظهر أنني لست كاملاً.",
+   "start": 454.33,
+   "end": 458.05
+  },
+  {
+   "n": 121,
+   "speaker": "Elif",
+   "en": "Mükemmel görünmek kötü mü?",
+   "ar": "أهل الظهور بمظهر الكامل سيئ؟",
+   "start": 458.4,
+   "end": 460.72
+  },
+  {
+   "n": 122,
+   "speaker": "Kerem",
+   "en": "Kötü; çünkü kimse mükemmel biriyle rahat konuşmuyor.",
+   "ar": "سيئ؛ لأن أحداً لا يتكلم بارتياح مع شخص كامل.",
+   "start": 461.07,
+   "end": 465.63
+  },
+  {
+   "n": 123,
+   "speaker": "Elif",
+   "en": "Peki hangi kelimeydi?",
+   "ar": "وأي كلمة كانت؟",
+   "start": 465.98,
+   "end": 468.02
+  },
+  {
+   "n": 124,
+   "speaker": "Kerem",
+   "en": "«Teşekkür» yerine başka bir şey söyledim.",
+   "ar": "قلت شيئاً آخر بدل «شكراً».",
+   "start": 468.37,
+   "end": 471.73
+  },
+  {
+   "n": 125,
+   "speaker": "Elif",
+   "en": "Ne dedin?",
+   "ar": "وماذا قلت؟",
+   "start": 472.08,
+   "end": 473.28
+  },
+  {
+   "n": 126,
+   "speaker": "Kerem",
+   "en": "Söylemeyeceğim; yeterince utandım.",
+   "ar": "لن أقوله؛ فقد خجلت بما يكفي.",
+   "start": 473.63,
+   "end": 476.47
+  },
+  {
+   "n": 127,
+   "speaker": "Elif",
+   "en": "Peki o an ne yaptın?",
+   "ar": "وماذا فعلت في تلك اللحظة؟",
+   "start": 476.82,
+   "end": 478.94
+  },
+  {
+   "n": 128,
+   "speaker": "Kerem",
+   "en": "Durmadım; cümleyi bitirdim ve doğrusunu sordum.",
+   "ar": "لم أتوقف؛ أكملت الجملة وسألت عن الصواب.",
+   "start": 479.29,
+   "end": 483.09
+  },
+  {
+   "n": 129,
+   "speaker": "Elif",
+   "en": "Doğrusunu sormak iyi bir hamle.",
+   "ar": "سؤالُك عن الصواب خطوة جيدة.",
+   "start": 483.44,
+   "end": 485.92
+  },
+  {
+   "n": 130,
+   "speaker": "Kerem",
+   "en": "En iyi hamle; çünkü öğrenmek istediğimi gösteriyor.",
+   "ar": "أفضل خطوة؛ لأنها تُظهر أنني أريد أن أتعلم.",
+   "start": 486.27,
+   "end": 490.51
+  },
+  {
+   "n": 131,
+   "speaker": "Elif",
+   "en": "Müşteri ne yaptı?",
+   "ar": "وماذا فعل العميل؟",
+   "start": 490.86,
+   "end": 492.7
+  },
+  {
+   "n": 132,
+   "speaker": "Kerem",
+   "en": "Yazdı ve bana verdi; sonra üç kere tekrarlattı.",
+   "ar": "كتبها وأعطاني إياها؛ ثم جعلني أكررها ثلاث مرات.",
+   "start": 493.05,
+   "end": 498.05
+  },
+  {
+   "n": 133,
+   "speaker": "Elif",
+   "en": "Yani ders verdi.",
+   "ar": "أي أنه درّسك.",
+   "start": 498.4,
+   "end": 500.64
+  },
+  {
+   "n": 134,
+   "speaker": "Kerem",
+   "en": "Ders verdi; ve bu, toplantının en verimli kısmıydı.",
+   "ar": "درّسني؛ وكان هذا أنفع جزء في الاجتماع.",
+   "start": 500.99,
+   "end": 505.87
+  },
+  {
+   "n": 135,
+   "speaker": "Elif",
+   "en": "Toplantıda dil değişti mi?",
+   "ar": "وهل تغيرت اللغة في الاجتماع؟",
+   "start": 506.22,
+   "end": 508.26
+  },
+  {
+   "n": 136,
+   "speaker": "Kerem",
+   "en": "Değişti; müşteri bir noktada İngilizceye geçti.",
+   "ar": "تغيرت؛ انتقل العميل في مرحلة إلى الإنجليزية.",
+   "start": 508.61,
+   "end": 512.89
+  },
+  {
+   "n": 137,
+   "speaker": "Elif",
+   "en": "Tercüman ne yaptı?",
+   "ar": "وماذا فعل المترجم؟",
+   "start": 513.24,
+   "end": 515.16
+  },
+  {
+   "n": 138,
+   "speaker": "Kerem",
+   "en": "Sustu ve bekledi; benim kararımı bekledi.",
+   "ar": "صمت وانتظر؛ انتظر قراري.",
+   "start": 515.51,
+   "end": 519.35
+  },
+  {
+   "n": 139,
+   "speaker": "Elif",
+   "en": "Sen ne yaptın?",
+   "ar": "وماذا فعلت أنت؟",
+   "start": 519.7,
+   "end": 521.54
+  },
+  {
+   "n": 140,
+   "speaker": "Kerem",
+   "en": "İngilizceye geçtim; ama önce tercümana sordum.",
+   "ar": "انتقلت إلى الإنجليزية؛ لكنني سألت المترجم أولاً.",
+   "start": 521.89,
+   "end": 525.73
+  },
+  {
+   "n": 141,
+   "speaker": "Elif",
+   "en": "Ne diye sordun?",
+   "ar": "وماذا سألته؟",
+   "start": 526.08,
+   "end": 527.6
+  },
+  {
+   "n": 142,
+   "speaker": "Kerem",
+   "en": "«Bu senin için sorun olur mu?» diye.",
+   "ar": "سألته: «أيضايقك هذا؟»",
+   "start": 527.95,
+   "end": 530.87
+  },
+  {
+   "n": 143,
+   "speaker": "Elif",
+   "en": "Bu bir nezaket mi, yoksa kontrol mü?",
+   "ar": "أهذه لباقة أم ضبط للأمر؟",
+   "start": 531.22,
+   "end": 534.26
+  },
+  {
+   "n": 144,
+   "speaker": "Kerem",
+   "en": "İkisi de; çünkü onu odada bırakmak istemedim.",
+   "ar": "كلاهما؛ لأنني لم أرد أن أتركه وحيداً في الغرفة.",
+   "start": 534.61,
+   "end": 538.21
+  },
+  {
+   "n": 145,
+   "speaker": "Elif",
+   "en": "İngilizceye geçmek doğru muydu?",
+   "ar": "أكان الانتقال إلى الإنجليزية صواباً؟",
+   "start": 538.56,
+   "end": 541.28
+  },
+  {
+   "n": 146,
+   "speaker": "Kerem",
+   "en": "Doğruydu; ama bir şartla: herkesin anladığından emin olmak.",
+   "ar": "كان صواباً؛ بشرط: التأكد من أن الجميع يفهمون.",
+   "start": 541.63,
+   "end": 547.11
+  },
+  {
+   "n": 147,
+   "speaker": "Elif",
+   "en": "Nasıl emin oldun?",
+   "ar": "وكيف تأكدت؟",
+   "start": 547.46,
+   "end": 549.26
+  },
+  {
+   "n": 148,
+   "speaker": "Kerem",
+   "en": "Bir kişiye sordum: «Sizin için uygun mu?»",
+   "ar": "سألت شخصاً: «هل هذا مناسب لكم؟»",
+   "start": 549.61,
+   "end": 552.85
+  },
+  {
+   "n": 149,
+   "speaker": "Elif",
+   "en": "Ya «hayır» deseydi?",
+   "ar": "وإن قال «لا»؟",
+   "start": 553.2,
+   "end": 555.08
+  },
+  {
+   "n": 150,
+   "speaker": "Kerem",
+   "en": "O zaman tercümana dönerdim.",
+   "ar": "حينها أعود إلى المترجم.",
+   "start": 555.43,
+   "end": 557.83
+  },
+  {
+   "n": 151,
+   "speaker": "Elif",
+   "en": "Peki o tek cümleyi ne zaman söyledin?",
+   "ar": "ومتى قلت تلك الجملة الواحدة؟",
+   "start": 558.18,
+   "end": 562.02
+  },
+  {
+   "n": 152,
+   "speaker": "Kerem",
+   "en": "Toplantının sonunda, onların dilinde.",
+   "ar": "في نهاية الاجتماع، بلغتهم.",
+   "start": 562.37,
+   "end": 565.65
+  },
+  {
+   "n": 153,
+   "speaker": "Elif",
+   "en": "Hangi cümleydi?",
+   "ar": "وأي جملة كانت؟",
+   "start": 566.0,
+   "end": 567.48
+  },
+  {
+   "n": 154,
+   "speaker": "Kerem",
+   "en": "«Bize ayırdığınız zaman için teşekkür ederim.»",
+   "ar": "«أشكركم على الوقت الذي منحتموني.»",
+   "start": 567.83,
+   "end": 571.11
+  },
+  {
+   "n": 155,
+   "speaker": "Elif",
+   "en": "Bunu tercümansız mı söyledin?",
+   "ar": "أقلتها بلا مترجم؟",
+   "start": 571.46,
+   "end": 574.18
+  },
+  {
+   "n": 156,
+   "speaker": "Kerem",
+   "en": "Tercümansız; ve yavaş söyledim.",
+   "ar": "بلا مترجم؛ وقلتها ببطء.",
+   "start": 574.53,
+   "end": 578.17
+  },
+  {
+   "n": 157,
+   "speaker": "Elif",
+   "en": "Nasıl karşılandı?",
+   "ar": "وكيف استُقبلت؟",
+   "start": 578.52,
+   "end": 580.28
+  },
+  {
+   "n": 158,
+   "speaker": "Kerem",
+   "en": "Önce şaşırdılar, sonra düzelttiler.",
+   "ar": "فوجئوا أولاً، ثم صححوا لي.",
+   "start": 580.63,
+   "end": 583.99
+  },
+  {
+   "n": 159,
+   "speaker": "Elif",
+   "en": "Düzelttiler mi?",
+   "ar": "صححوا لك؟",
+   "start": 584.34,
+   "end": 585.86
+  },
+  {
+   "n": 160,
+   "speaker": "Kerem",
+   "en": "Düzelttiler; ve bu düzeltme bir hediyeydi.",
+   "ar": "صححوا؛ وكان هذا التصحيح هدية.",
+   "start": 586.21,
+   "end": 589.89
+  },
+  {
+   "n": 161,
+   "speaker": "Elif",
+   "en": "Neden hediye?",
+   "ar": "ولماذا هدية؟",
+   "start": 590.24,
+   "end": 591.8
+  },
+  {
+   "n": 162,
+   "speaker": "Kerem",
+   "en": "Çünkü dinlediklerini ve önemsediklerini gösterdi.",
+   "ar": "لأنه أظهر أنهم سمعوا وأنهم يهتمون.",
+   "start": 592.15,
+   "end": 596.47
+  },
+  {
+   "n": 163,
+   "speaker": "Elif",
+   "en": "O cümleyi ezberlemiş miydin?",
+   "ar": "أكنت قد حفظت تلك الجملة؟",
+   "start": 596.82,
+   "end": 599.26
+  },
+  {
+   "n": 164,
+   "speaker": "Kerem",
+   "en": "Uçakta yirmi kere tekrar etmiştim.",
+   "ar": "كنت قد كررتها في الطائرة عشرين مرة.",
+   "start": 599.61,
+   "end": 602.37
+  },
+  {
+   "n": 165,
+   "speaker": "Elif",
+   "en": "Yirmi kere çok değil mi?",
+   "ar": "أليست عشرين مرة كثيرة؟",
+   "start": 602.72,
+   "end": 604.92
+  },
+  {
+   "n": 166,
+   "speaker": "Kerem",
+   "en": "Az bile; çünkü ilk üç seferinde yanlış söyledim.",
+   "ar": "بل قليلة؛ لأنني نطقتها خطأ في المرات الثلاث الأولى.",
+   "start": 605.27,
+   "end": 609.07
+  },
+  {
+   "n": 167,
+   "speaker": "Elif",
+   "en": "Nasıl anladın yanlış olduğunu?",
+   "ar": "وكيف عرفت أنها خطأ؟",
+   "start": 609.42,
+   "end": 611.78
+  },
+  {
+   "n": 168,
+   "speaker": "Kerem",
+   "en": "Telefon uygulaması dinledi ve «bunu mu demek istediniz» diye sordu.",
+   "ar": "سمعها تطبيق الهاتف وسأل: «أهذا ما تقصده؟»",
+   "start": 612.13,
+   "end": 617.81
+  },
+  {
+   "n": 169,
+   "speaker": "Elif",
+   "en": "Teknoloji işe yaradı mı?",
+   "ar": "وهل أفادت التقنية؟",
+   "start": 618.16,
+   "end": 620.08
+  },
+  {
+   "n": 170,
+   "speaker": "Kerem",
+   "en": "Yaradı; ama yalnızca tek kelime için.",
+   "ar": "أفادت؛ لكن لكلمة واحدة فقط.",
+   "start": 620.43,
+   "end": 624.11
+  },
+  {
+   "n": 171,
+   "speaker": "Elif",
+   "en": "Cümle için yaramadı mı?",
+   "ar": "ألم تُفد في الجملة؟",
+   "start": 624.46,
+   "end": 626.5
+  },
+  {
+   "n": 172,
+   "speaker": "Kerem",
+   "en": "Cümleyi o kurmadı; ben kurdum, o kontrol etti.",
+   "ar": "لم تكوّن الجملة؛ أنا كوّنتها وهي راجعتها.",
+   "start": 626.85,
+   "end": 631.09
+  },
+  {
+   "n": 173,
+   "speaker": "Elif",
+   "en": "Bu fark önemli mi?",
+   "ar": "أهذا الفرق مهم؟",
+   "start": 631.44,
+   "end": 633.24
+  },
+  {
+   "n": 174,
+   "speaker": "Kerem",
+   "en": "Önemli; çünkü kuran hatırlar, kontrol eden unutur.",
+   "ar": "مهم؛ لأن من كوّن يتذكر، ومن راجع ينسى.",
+   "start": 633.59,
+   "end": 638.79
+  },
+  {
+   "n": 175,
+   "speaker": "Elif",
+   "en": "Toplantının en zor anı hangisiydi?",
+   "ar": "وما أصعب لحظة في الاجتماع؟",
+   "start": 639.14,
+   "end": 642.7
+  },
+  {
+   "n": 176,
+   "speaker": "Kerem",
+   "en": "Sessizlik anıydı.",
+   "ar": "لحظة الصمت.",
+   "start": 643.05,
+   "end": 644.85
+  },
+  {
+   "n": 177,
+   "speaker": "Elif",
+   "en": "Hangi sessizlik?",
+   "ar": "وأي صمت؟",
+   "start": 645.2,
+   "end": 647.04
+  },
+  {
+   "n": 178,
+   "speaker": "Kerem",
+   "en": "Bir soruya cevap veremediğim an; tercüman da bekledi.",
+   "ar": "لحظة لم أستطع الجواب عن سؤال؛ وانتظر المترجم أيضاً.",
+   "start": 647.39,
+   "end": 651.31
+  },
+  {
+   "n": 179,
+   "speaker": "Elif",
+   "en": "Neden bekledi?",
+   "ar": "ولماذا انتظر؟",
+   "start": 651.66,
+   "end": 653.26
+  },
+  {
+   "n": 180,
+   "speaker": "Kerem",
+   "en": "Çünkü cevap bende değildi, bilgideydi.",
+   "ar": "لأن الجواب لم يكن عندي بل في المعلومة.",
+   "start": 653.61,
+   "end": 657.05
+  },
+  {
+   "n": 181,
+   "speaker": "Elif",
+   "en": "O an ne yaptın?",
+   "ar": "وماذا فعلت حينها؟",
+   "start": 657.4,
+   "end": 659.2
+  },
+  {
+   "n": 182,
+   "speaker": "Kerem",
+   "en": "«Bilmiyorum, yarın yazarım» dedim.",
+   "ar": "قلت: «لا أعرف، سأكتب غداً».",
+   "start": 659.55,
+   "end": 662.43
+  },
+  {
+   "n": 183,
+   "speaker": "Elif",
+   "en": "Bu cevap zayıf görünmedi mi?",
+   "ar": "ألم يبدُ هذا الجواب ضعيفاً؟",
+   "start": 662.78,
+   "end": 665.18
+  },
+  {
+   "n": 184,
+   "speaker": "Kerem",
+   "en": "Görünmedi; çünkü tarih verdim.",
+   "ar": "لم يبدُ؛ لأنني أعطيت تاريخاً.",
+   "start": 665.53,
+   "end": 668.65
+  },
+  {
+   "n": 185,
+   "speaker": "Elif",
+   "en": "Tarih her zaman kurtarır mı?",
+   "ar": "وهل يُنقذ التاريخ دائماً؟",
+   "start": 669.0,
+   "end": 671.44
+  },
+  {
+   "n": 186,
+   "speaker": "Kerem",
+   "en": "Kurtarmaz; ama uydurmaktan iyidir.",
+   "ar": "لا يُنقذ دائماً؛ لكنه أفضل من الاختلاق.",
+   "start": 671.79,
+   "end": 675.07
+  },
+  {
+   "n": 187,
+   "speaker": "Elif",
+   "en": "Uydurmak neden kötü?",
+   "ar": "ولماذا الاختلاق سيئ؟",
+   "start": 675.42,
+   "end": 677.42
+  },
+  {
+   "n": 188,
+   "speaker": "Kerem",
+   "en": "Çünkü yurt dışında yalan daha pahalı; kontrol edilmesi kolay.",
+   "ar": "لأن الكذب في الخارج أغلى؛ والتحقق منه سهل.",
+   "start": 677.77,
+   "end": 682.77
+  },
+  {
+   "n": 189,
+   "speaker": "Elif",
+   "en": "O zaman dürüstlük bir strateji.",
+   "ar": "إذن الصدق استراتيجية.",
+   "start": 683.12,
+   "end": 685.84
+  },
+  {
+   "n": 190,
+   "speaker": "Kerem",
+   "en": "Dürüstlük hem strateji hem de tek güvenli yol.",
+   "ar": "الصدق استراتيجية وهو الطريق الآمن الوحيد.",
+   "start": 686.19,
+   "end": 690.23
+  },
+  {
+   "n": 191,
+   "speaker": "Elif",
+   "en": "Ikinci bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثانية.",
+   "start": 691.23,
+   "end": 693.79
+  },
+  {
+   "n": 192,
+   "speaker": "Elif",
+   "en": "Kerem uzun cümle kurdu, tercüman özetledi, şaka kayboldu.",
+   "ar": "كوّن كريم جملة طويلة، فلخّص المترجم، وضاعت النكتة.",
+   "start": 694.14,
+   "end": 699.58
+  },
+  {
+   "n": 193,
+   "speaker": "Elif",
+   "en": "Bir daha: Kerem uzun cümle kurdu, tercüman özetledi, şaka kayboldu.",
+   "ar": "مرة أخرى: كوّن كريم جملة طويلة، فلخّص المترجم، وضاعت النكتة.",
+   "start": 699.93,
+   "end": 707.09
+  },
+  {
+   "n": 194,
+   "speaker": "Elif",
+   "en": "Bir kelimeyi yanlış söyledi, oda güldü, o da güldü.",
+   "ar": "نطق كلمة خطأ، فضحكت الغرفة، وضحك هو أيضاً.",
+   "start": 707.44,
+   "end": 712.48
+  },
+  {
+   "n": 195,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir kelimeyi yanlış söyledi, oda güldü, o da güldü.",
+   "ar": "مرة أخرى: نطق كلمة خطأ، فضحكت الغرفة، وضحك هو أيضاً.",
+   "start": 712.83,
+   "end": 719.43
+  },
+  {
+   "n": 196,
+   "speaker": "Elif",
+   "en": "Doğrusunu sormak toplantının en verimli kısmı oldu.",
+   "ar": "كان سؤاله عن الصواب أنفع جزء في الاجتماع.",
+   "start": 719.78,
+   "end": 724.1
+  },
+  {
+   "n": 197,
+   "speaker": "Elif",
+   "en": "Bir daha: Doğrusunu sormak toplantının en verimli kısmı oldu.",
+   "ar": "مرة أخرى: كان سؤاله عن الصواب أنفع جزء في الاجتماع.",
+   "start": 724.45,
+   "end": 730.45
+  },
+  {
+   "n": 198,
+   "speaker": "Elif",
+   "en": "Müşteri İngilizceye geçti; Kerem önce tercümana sordu.",
+   "ar": "انتقل العميل إلى الإنجليزية؛ فسأل كريم المترجم أولاً.",
+   "start": 730.8,
+   "end": 735.16
+  },
+  {
+   "n": 199,
+   "speaker": "Elif",
+   "en": "Bir daha: Müşteri İngilizceye geçti; Kerem önce tercümana sordu.",
+   "ar": "مرة أخرى: انتقل العميل إلى الإنجليزية؛ فسأل كريم المترجم أولاً.",
+   "start": 735.51,
+   "end": 742.35
+  },
+  {
+   "n": 200,
+   "speaker": "Elif",
+   "en": "Son cümleyi onların dilinde, tercümansız söyledi.",
+   "ar": "قال الجملة الأخيرة بلغتهم، بلا مترجم.",
+   "start": 742.7,
+   "end": 747.02
+  },
+  {
+   "n": 201,
+   "speaker": "Elif",
+   "en": "Bir daha: Son cümleyi onların dilinde, tercümansız söyledi.",
+   "ar": "مرة أخرى: قال الجملة الأخيرة بلغتهم، بلا مترجم.",
+   "start": 747.37,
+   "end": 752.53
+  },
+  {
+   "n": 202,
+   "speaker": "Elif",
+   "en": "Uygulama cümleyi kurmadı, kontrol etti; kuran hatırlar.",
+   "ar": "التطبيق لم يكوّن الجملة بل راجعها؛ ومن كوّنها يتذكرها.",
+   "start": 752.88,
+   "end": 758.12
+  },
+  {
+   "n": 203,
+   "speaker": "Elif",
+   "en": "Bir daha: Uygulama cümleyi kurmadı, kontrol etti; kuran hatırlar.",
+   "ar": "مرة أخرى: التطبيق لم يكوّن الجملة بل راجعها؛ ومن كوّنها يتذكرها.",
+   "start": 758.47,
+   "end": 764.47
+  },
+  {
+   "n": 204,
+   "speaker": "Elif",
+   "en": "Üçüncü bölüm: dönüş.",
+   "ar": "الجزء الثالثة: العودة.",
+   "start": 765.47,
+   "end": 767.83
+  },
+  {
+   "n": 205,
+   "speaker": "Elif",
+   "en": "Döndün. Nasıl geçti?",
+   "ar": "عدت. كيف مضت؟",
+   "start": 768.18,
+   "end": 770.46
+  },
+  {
+   "n": 206,
+   "speaker": "Kerem",
+   "en": "Üç gün, iki toplantı, ve bir sürü küçük utanç.",
+   "ar": "ثلاثة أيام، واجتماعان، وكثير من الحرج الصغير.",
+   "start": 770.81,
+   "end": 775.25
+  },
+  {
+   "n": 207,
+   "speaker": "Elif",
+   "en": "Utançlar öğretti mi?",
+   "ar": "وهل علّمك الحرج؟",
+   "start": 775.6,
+   "end": 777.76
+  },
+  {
+   "n": 208,
+   "speaker": "Kerem",
+   "en": "En çok onlar öğretti.",
+   "ar": "أكثر ما علّمني هو.",
+   "start": 778.11,
+   "end": 780.23
+  },
+  {
+   "n": 209,
+   "speaker": "Elif",
+   "en": "Ne öğrendin?",
+   "ar": "وماذا تعلمت؟",
+   "start": 780.58,
+   "end": 782.14
+  },
+  {
+   "n": 210,
+   "speaker": "Kerem",
+   "en": "Toplantının dili ile koridorun dili aynı değil.",
+   "ar": "لغة الاجتماع ليست لغة الممر.",
+   "start": 782.49,
+   "end": 786.69
+  },
+  {
+   "n": 211,
+   "speaker": "Elif",
+   "en": "Nasıl farklı?",
+   "ar": "وكيف تختلفان؟",
+   "start": 787.04,
+   "end": 788.48
+  },
+  {
+   "n": 212,
+   "speaker": "Kerem",
+   "en": "Toplantıda tercüman var, koridorda yok.",
+   "ar": "في الاجتماع مترجم، وفي الممر لا.",
+   "start": 788.83,
+   "end": 792.19
+  },
+  {
+   "n": 213,
+   "speaker": "Elif",
+   "en": "Koridorda ne oldu?",
+   "ar": "وماذا حدث في الممر؟",
+   "start": 792.54,
+   "end": 794.7
+  },
+  {
+   "n": 214,
+   "speaker": "Kerem",
+   "en": "Kahve alırken sırayı bilmedim ve öne geçtim.",
+   "ar": "لم أعرف الدور وأنا آخذ القهوة، فتقدمت.",
+   "start": 795.05,
+   "end": 799.09
+  },
+  {
+   "n": 215,
+   "speaker": "Elif",
+   "en": "Ne yaptın?",
+   "ar": "وماذا فعلت؟",
+   "start": 799.44,
+   "end": 800.72
+  },
+  {
+   "n": 216,
+   "speaker": "Kerem",
+   "en": "Özür diledim; ama yanlış kelimeyle.",
+   "ar": "اعتذرت؛ لكن بكلمة خاطئة.",
+   "start": 801.07,
+   "end": 804.19
+  },
+  {
+   "n": 217,
+   "speaker": "Elif",
+   "en": "Yine mi yanlış kelime?",
+   "ar": "كلمة خاطئة مرة أخرى؟",
+   "start": 804.54,
+   "end": 806.7
+  },
+  {
+   "n": 218,
+   "speaker": "Kerem",
+   "en": "Yine; ama bu kez gülen ben oldum.",
+   "ar": "مرة أخرى؛ لكن الضاحك هذه المرة كنت أنا.",
+   "start": 807.05,
+   "end": 810.77
+  },
+  {
+   "n": 219,
+   "speaker": "Elif",
+   "en": "Bu iyi bir işaret.",
+   "ar": "هذه علامة جيدة.",
+   "start": 811.12,
+   "end": 812.92
+  },
+  {
+   "n": 220,
+   "speaker": "Kerem",
+   "en": "İyi bir işaret; çünkü kendime gülmeyi öğrendim.",
+   "ar": "علامة جيدة؛ لأنني تعلمت أن أضحك على نفسي.",
+   "start": 813.27,
+   "end": 817.07
+  },
+  {
+   "n": 221,
+   "speaker": "Elif",
+   "en": "Peki iş nasıl gitti?",
+   "ar": "وكيف مضى العمل؟",
+   "start": 817.42,
+   "end": 819.62
+  },
+  {
+   "n": 222,
+   "speaker": "Kerem",
+   "en": "İkinci toplantı daha iyiydi.",
+   "ar": "الاجتماع الثاني كان أفضل.",
+   "start": 819.97,
+   "end": 822.53
+  },
+  {
+   "n": 223,
+   "speaker": "Elif",
+   "en": "Neden?",
+   "ar": "ولماذا؟",
+   "start": 822.88,
+   "end": 824.08
+  },
+  {
+   "n": 224,
+   "speaker": "Kerem",
+   "en": "Çünkü kısa cümle kurdum ve durdum.",
+   "ar": "لأنني كوّنت جملة قصيرة وتوقفت.",
+   "start": 824.43,
+   "end": 827.51
+  },
+  {
+   "n": 225,
+   "speaker": "Elif",
+   "en": "Tercüman memnun muydu?",
+   "ar": "وهل كان المترجم راضياً؟",
+   "start": 827.86,
+   "end": 830.06
+  },
+  {
+   "n": 226,
+   "speaker": "Kerem",
+   "en": "Memnundu; ve daha iyi çevirdi.",
+   "ar": "كان راضياً؛ وترجم أفضل.",
+   "start": 830.41,
+   "end": 833.33
+  },
+  {
+   "n": 227,
+   "speaker": "Elif",
+   "en": "Demek ki kural işe yarıyor.",
+   "ar": "إذن القاعدة تعمل.",
+   "start": 833.68,
+   "end": 836.24
+  },
+  {
+   "n": 228,
+   "speaker": "Kerem",
+   "en": "Yarıyor; ama uygulaması zor.",
+   "ar": "تعمل؛ لكن تطبيقها صعب.",
+   "start": 836.59,
+   "end": 839.19
+  },
+  {
+   "n": 229,
+   "speaker": "Elif",
+   "en": "Neden zor?",
+   "ar": "ولماذا صعب؟",
+   "start": 839.54,
+   "end": 840.94
+  },
+  {
+   "n": 230,
+   "speaker": "Kerem",
+   "en": "Çünkü insan uzun cümle kurunca kendini akıllı sanıyor.",
+   "ar": "لأن الإنسان حين يكوّن جملة طويلة يظن نفسه ذكياً.",
+   "start": 841.29,
+   "end": 845.45
+  },
+  {
+   "n": 231,
+   "speaker": "Elif",
+   "en": "Akıllı görünmek mi istiyoruz?",
+   "ar": "أهل نريد أن نبدو أذكياء؟",
+   "start": 845.8,
+   "end": 847.88
+  },
+  {
+   "n": 232,
+   "speaker": "Kerem",
+   "en": "Görünmek istiyoruz; anlaşılmayı istemek daha zor.",
+   "ar": "نريد أن نبدو؛ وأصعب من ذلك أن نريد أن يُفهم كلامنا.",
+   "start": 848.23,
+   "end": 852.23
+  },
+  {
+   "n": 233,
+   "speaker": "Elif",
+   "en": "Bir dahaki sefere ne yapacaksın?",
+   "ar": "وماذا ستفعل في المرة القادمة؟",
+   "start": 852.58,
+   "end": 855.06
+  },
+  {
+   "n": 234,
+   "speaker": "Kerem",
+   "en": "Beş cümle, bir soru, bir teşekkür.",
+   "ar": "خمس جمل، وسؤال، وشكر.",
+   "start": 855.41,
+   "end": 859.09
+  },
+  {
+   "n": 235,
+   "speaker": "Elif",
+   "en": "Hepsi bu mu?",
+   "ar": "أهذا كل شيء؟",
+   "start": 859.44,
+   "end": 860.76
+  },
+  {
+   "n": 236,
+   "speaker": "Kerem",
+   "en": "Bir de bir hafta önce başlayacağım.",
+   "ar": "وأيضاً سأبدأ قبل أسبوع.",
+   "start": 861.11,
+   "end": 863.95
+  },
+  {
+   "n": 237,
+   "speaker": "Elif",
+   "en": "Neden bir hafta önce?",
+   "ar": "ولماذا قبل أسبوع؟",
+   "start": 864.3,
+   "end": 866.14
+  },
+  {
+   "n": 238,
+   "speaker": "Kerem",
+   "en": "Çünkü dil son gece öğrenilmiyor.",
+   "ar": "لأن اللغة لا تُتعلم في الليلة الأخيرة.",
+   "start": 866.49,
+   "end": 869.77
+  },
+  {
+   "n": 239,
+   "speaker": "Elif",
+   "en": "Son gece ne oluyor?",
+   "ar": "وماذا يحدث في الليلة الأخيرة؟",
+   "start": 870.12,
+   "end": 872.2
+  },
+  {
+   "n": 240,
+   "speaker": "Kerem",
+   "en": "Panik oluyor; ve panik kelimeleri siliyor.",
+   "ar": "يحدث الهلع؛ والهلع يمحو الكلمات.",
+   "start": 872.55,
+   "end": 876.39
+  },
+  {
+   "n": 241,
+   "speaker": "Elif",
+   "en": "Bunu nasıl biliyorsun?",
+   "ar": "وكيف تعرف هذا؟",
+   "start": 876.74,
+   "end": 878.74
+  },
+  {
+   "n": 242,
+   "speaker": "Kerem",
+   "en": "Yaşadım; uçakta on cümle çalıştım, üçü kaldı.",
+   "ar": "عشته؛ درست عشر جمل في الطائرة، فبقيت ثلاث.",
+   "start": 879.09,
+   "end": 883.57
+  },
+  {
+   "n": 243,
+   "speaker": "Elif",
+   "en": "Üçü yeterliydi.",
+   "ar": "الثلاث كانت كافية.",
+   "start": 883.92,
+   "end": 885.64
+  },
+  {
+   "n": 244,
+   "speaker": "Kerem",
+   "en": "Yeterliydi; ama dördüncüsü olsa daha iyi olurdu.",
+   "ar": "كانت كافية؛ لكن الرابعة كانت ستجعل الأمر أفضل.",
+   "start": 885.99,
+   "end": 890.03
+  },
+  {
+   "n": 245,
+   "speaker": "Elif",
+   "en": "Müşteriyle iletişim devam edecek mi?",
+   "ar": "وهل ستستمر التواصل مع العميل؟",
+   "start": 890.38,
+   "end": 893.54
+  },
+  {
+   "n": 246,
+   "speaker": "Kerem",
+   "en": "Edecek; bana kendi dilinde kısa bir e-posta yazdı.",
+   "ar": "سيستمر؛ كتب لي بريداً قصيراً بلغته.",
+   "start": 893.89,
+   "end": 898.33
+  },
+  {
+   "n": 247,
+   "speaker": "Elif",
+   "en": "Anladın mı?",
+   "ar": "وهل فهمته؟",
+   "start": 898.68,
+   "end": 899.88
+  },
+  {
+   "n": 248,
+   "speaker": "Kerem",
+   "en": "Yarısını; diğer yarısını sözlükle.",
+   "ar": "نصفه؛ والنصف الآخر بالقاموس.",
+   "start": 900.23,
+   "end": 903.35
+  },
+  {
+   "n": 249,
+   "speaker": "Elif",
+   "en": "Cevabı hangi dilde yazacaksın?",
+   "ar": "وبأي لغة ستكتب الجواب؟",
+   "start": 903.7,
+   "end": 906.1
+  },
+  {
+   "n": 250,
+   "speaker": "Kerem",
+   "en": "Onların dilinde, kısa; ve İngilizcesini de ekleyeceğim.",
+   "ar": "بلغتهم، قصيراً؛ وسأضيف نسخة إنجليزية.",
+   "start": 906.45,
+   "end": 911.13
+  },
+  {
+   "n": 251,
+   "speaker": "Elif",
+   "en": "Neden iki dilde?",
+   "ar": "ولماذا بلغتين؟",
+   "start": 911.48,
+   "end": 913.36
+  },
+  {
+   "n": 252,
+   "speaker": "Kerem",
+   "en": "Çünkü anlaşılma sorumluluğu bende.",
+   "ar": "لأن مسؤولية الفهم عليّ.",
+   "start": 913.71,
+   "end": 916.87
+  },
+  {
+   "n": 253,
+   "speaker": "Elif",
+   "en": "Bu adil mi?",
+   "ar": "أهذا عدل؟",
+   "start": 917.22,
+   "end": 918.7
+  },
+  {
+   "n": 254,
+   "speaker": "Kerem",
+   "en": "Adil değil; ama işe yarıyor.",
+   "ar": "ليس عدلاً؛ لكنه يعمل.",
+   "start": 919.05,
+   "end": 921.77
+  },
+  {
+   "n": 255,
+   "speaker": "Elif",
+   "en": "Peki ya hata yaparsan?",
+   "ar": "وإن أخطأت؟",
+   "start": 922.12,
+   "end": 924.32
+  },
+  {
+   "n": 256,
+   "speaker": "Kerem",
+   "en": "Hata yapacağım; önemli olan hatayı erken yapmak.",
+   "ar": "سأخطئ؛ المهم أن أخطئ مبكراً.",
+   "start": 924.67,
+   "end": 928.91
+  },
+  {
+   "n": 257,
+   "speaker": "Elif",
+   "en": "Erken hata nasıl olur?",
+   "ar": "وكيف يكون الخطأ المبكر؟",
+   "start": 929.26,
+   "end": 931.62
+  },
+  {
+   "n": 258,
+   "speaker": "Kerem",
+   "en": "Küçük cümlede yapılan hata küçük olur.",
+   "ar": "الخطأ في جملة صغيرة يكون صغيراً.",
+   "start": 931.97,
+   "end": 935.37
+  },
+  {
+   "n": 259,
+   "speaker": "Elif",
+   "en": "Bugün ne öğrendin?",
+   "ar": "وماذا تعلمت اليوم؟",
+   "start": 935.72,
+   "end": 937.72
+  },
+  {
+   "n": 260,
+   "speaker": "Kerem",
+   "en": "Dil bilmemek ayıp değil; bilmemeyi saklamak ayıp.",
+   "ar": "ألا تعرف اللغة ليس عيباً؛ العيب أن تخفي أنك لا تعرف.",
+   "start": 938.07,
+   "end": 942.15
+  },
+  {
+   "n": 261,
+   "speaker": "Elif",
+   "en": "Bu cümleyi sevdim.",
+   "ar": "أحببت هذه الجملة.",
+   "start": 942.5,
+   "end": 944.46
+  },
+  {
+   "n": 262,
+   "speaker": "Kerem",
+   "en": "Ben de; ve artık uyguluyorum.",
+   "ar": "وأنا أيضاً؛ وأنا أطبقها الآن.",
+   "start": 944.81,
+   "end": 947.61
+  },
+  {
+   "n": 263,
+   "speaker": "Elif",
+   "en": "Nasıl uyguluyorsun?",
+   "ar": "وكيف تطبقها؟",
+   "start": 947.96,
+   "end": 949.8
+  },
+  {
+   "n": 264,
+   "speaker": "Kerem",
+   "en": "Bilmediğimde «bilmiyorum» diyorum, ve ardından bir tarih veriyorum.",
+   "ar": "حين لا أعرف أقول «لا أعرف»، ثم أعطي تاريخاً.",
+   "start": 950.15,
+   "end": 954.83
+  },
+  {
+   "n": 265,
+   "speaker": "Elif",
+   "en": "Tarih yine karşımıza çıktı.",
+   "ar": "ظهر التاريخ مرة أخرى.",
+   "start": 955.18,
+   "end": 957.7
+  },
+  {
+   "n": 266,
+   "speaker": "Kerem",
+   "en": "Çıktı; çünkü tarih güvenin dilidir.",
+   "ar": "ظهر؛ لأن التاريخ هو لغة الثقة.",
+   "start": 958.05,
+   "end": 961.69
+  },
+  {
+   "n": 267,
+   "speaker": "Elif",
+   "en": "Bugünkü ders bu mu?",
+   "ar": "أهذا درس اليوم؟",
+   "start": 962.04,
+   "end": 964.2
+  },
+  {
+   "n": 268,
+   "speaker": "Kerem",
+   "en": "Bu; ve bir de şu: yurt dışında en değerli cümle en kısa cümledir.",
+   "ar": "هذا؛ وأيضاً: في الخارج أغلى جملة هي أقصر جملة.",
+   "start": 964.55,
+   "end": 970.55
+  },
+  {
+   "n": 269,
+   "speaker": "Elif",
+   "en": "En kısa cümle hangisi?",
+   "ar": "وأي جملة هي الأقصر؟",
+   "start": 970.9,
+   "end": 973.1
+  },
+  {
+   "n": 270,
+   "speaker": "Kerem",
+   "en": "«Anlamadım, tekrar eder misiniz?»",
+   "ar": "«لم أفهم، هل تعيدون؟»",
+   "start": 973.45,
+   "end": 976.13
+  },
+  {
+   "n": 271,
+   "speaker": "Elif",
+   "en": "Bunu kaç kere söyledin?",
+   "ar": "وكم مرة قلتها؟",
+   "start": 976.48,
+   "end": 978.8
+  },
+  {
+   "n": 272,
+   "speaker": "Kerem",
+   "en": "Saymadım; ama ilk gün on kereden fazla.",
+   "ar": "لم أُحصِ؛ لكن في اليوم الأول أكثر من عشر مرات.",
+   "start": 979.15,
+   "end": 982.47
+  },
+  {
+   "n": 273,
+   "speaker": "Elif",
+   "en": "Utanmadın mı?",
+   "ar": "ألم تخجل؟",
+   "start": 982.82,
+   "end": 984.34
+  },
+  {
+   "n": 274,
+   "speaker": "Kerem",
+   "en": "Utanmıştım; sonra fark ettim ki herkes söylüyor.",
+   "ar": "خجلت؛ ثم أدركت أن الجميع يقولونها.",
+   "start": 984.69,
+   "end": 988.85
+  },
+  {
+   "n": 275,
+   "speaker": "Elif",
+   "en": "O zaman yalnız değilsin.",
+   "ar": "إذن لست وحدك.",
+   "start": 989.2,
+   "end": 991.44
+  },
+  {
+   "n": 276,
+   "speaker": "Kerem",
+   "en": "Yalnız değilim; ve bu, dil öğrenmenin ilk adımı.",
+   "ar": "لست وحدي؛ وهذا أول خطوة في تعلم اللغة.",
+   "start": 991.79,
+   "end": 995.87
+  },
+  {
+   "n": 277,
+   "speaker": "Elif",
+   "en": "Üçüncü bölümün önemli cümleleri.",
+   "ar": "الجمل المهمة في الجزء الثالثة.",
+   "start": 996.87,
+   "end": 999.59
+  },
+  {
+   "n": 278,
+   "speaker": "Elif",
+   "en": "Üç gün, iki toplantı, ve bir sürü küçük utanç.",
+   "ar": "ثلاثة أيام، واجتماعان، وكثير من الحرج الصغير.",
+   "start": 999.94,
+   "end": 1004.9
+  },
+  {
+   "n": 279,
+   "speaker": "Elif",
+   "en": "Bir daha: Üç gün, iki toplantı, ve bir sürü küçük utanç.",
+   "ar": "مرة أخرى: ثلاثة أيام، واجتماعان، وكثير من الحرج الصغير.",
+   "start": 1005.25,
+   "end": 1011.01
+  },
+  {
+   "n": 280,
+   "speaker": "Elif",
+   "en": "Toplantının dili ile koridorun dili aynı değil.",
+   "ar": "لغة الاجتماع ليست لغة الممر.",
+   "start": 1011.36,
+   "end": 1015.36
+  },
+  {
+   "n": 281,
+   "speaker": "Elif",
+   "en": "Bir daha: Toplantının dili ile koridorun dili aynı değil.",
+   "ar": "مرة أخرى: لغة الاجتماع ليست لغة الممر.",
+   "start": 1015.71,
+   "end": 1021.35
+  },
+  {
+   "n": 282,
+   "speaker": "Elif",
+   "en": "İkinci toplantı daha iyiydi: kısa cümle, sonra durmak.",
+   "ar": "الاجتماع الثاني كان أفضل: جملة قصيرة ثم توقف.",
+   "start": 1021.7,
+   "end": 1026.62
+  },
+  {
+   "n": 283,
+   "speaker": "Elif",
+   "en": "Bir daha: İkinci toplantı daha iyiydi: kısa cümle, sonra durmak.",
+   "ar": "مرة أخرى: الاجتماع الثاني كان أفضل: جملة قصيرة ثم توقف.",
+   "start": 1026.97,
+   "end": 1033.29
+  },
+  {
+   "n": 284,
+   "speaker": "Elif",
+   "en": "Bir dahaki sefere beş cümle, bir soru, bir teşekkür ve bir hafta önce başlamak.",
+   "ar": "في المرة القادمة خمس جمل، وسؤال، وشكر، وبداية قبل أسبوع.",
+   "start": 1033.64,
+   "end": 1041.04
+  },
+  {
+   "n": 285,
+   "speaker": "Elif",
+   "en": "Bir daha: Bir dahaki sefere beş cümle, bir soru, bir teşekkür ve bir hafta önce başlamak.",
+   "ar": "مرة أخرى: في المرة القادمة خمس جمل، وسؤال، وشكر، وبداية قبل أسبوع.",
+   "start": 1041.39,
+   "end": 1049.55
+  },
+  {
+   "n": 286,
+   "speaker": "Elif",
+   "en": "Cevap iki dilde yazılacak; anlaşılma sorumluluğu onda.",
+   "ar": "الجواب سيُكتب بلغتين؛ ومسؤولية الفهم عليه.",
+   "start": 1049.9,
+   "end": 1054.34
+  },
+  {
+   "n": 287,
+   "speaker": "Elif",
+   "en": "Bir daha: Cevap iki dilde yazılacak; anlaşılma sorumluluğu onda.",
+   "ar": "مرة أخرى: الجواب سيُكتب بلغتين؛ ومسؤولية الفهم عليه.",
+   "start": 1054.69,
+   "end": 1060.05
+  },
+  {
+   "n": 288,
+   "speaker": "Elif",
+   "en": "Dil bilmemek ayıp değil; bilmemeyi saklamak ayıp.",
+   "ar": "ألا تعرف اللغة ليس عيباً؛ العيب أن تخفي أنك لا تعرف.",
+   "start": 1060.4,
+   "end": 1065.12
+  },
+  {
+   "n": 289,
+   "speaker": "Elif",
+   "en": "Bir daha: Dil bilmemek ayıp değil; bilmemeyi saklamak ayıp.",
+   "ar": "مرة أخرى: ألا تعرف اللغة ليس عيباً؛ العيب أن تخفي أنك لا تعرف.",
+   "start": 1065.47,
+   "end": 1071.63
+  },
+  {
+   "n": 290,
+   "speaker": "Elif",
+   "en": "Yeni kelimeler.",
+   "ar": "كلمات جديدة.",
+   "start": 1072.63,
+   "end": 1074.31
+  },
+  {
+   "n": 291,
+   "speaker": "Elif",
+   "en": "tercüman: sözü başka dile aktaran kişi.",
+   "ar": "المترجم: من ينقل الكلام إلى لغة أخرى.",
+   "start": 1074.66,
+   "end": 1078.06
+  },
+  {
+   "n": 292,
+   "speaker": "Elif",
+   "en": "telaffuz: bir kelimeyi söyleme biçimi.",
+   "ar": "النطق: طريقة لفظ الكلمة.",
+   "start": 1078.41,
+   "end": 1081.73
+  },
+  {
+   "n": 293,
+   "speaker": "Elif",
+   "en": "özet: kısa ve öz anlatım.",
+   "ar": "الملخص: عرض قصير ومركّز.",
+   "start": 1082.08,
+   "end": 1084.92
+  },
+  {
+   "n": 294,
+   "speaker": "Elif",
+   "en": "nezaket: incelik ve saygı.",
+   "ar": "اللباقة: لطف واحترام.",
+   "start": 1085.27,
+   "end": 1088.23
+  },
+  {
+   "n": 295,
+   "speaker": "Elif",
+   "en": "menü: lokantada yemeklerin listesi.",
+   "ar": "القائمة: جدول الأطعمة في المطعم.",
+   "start": 1088.58,
+   "end": 1091.9
+  },
+  {
+   "n": 296,
+   "speaker": "Elif",
+   "en": "alerji: bedenin bir şeye aşırı tepkisi.",
+   "ar": "الحساسية: رد فعل مبالغ للجسم على شيء.",
+   "start": 1092.25,
+   "end": 1096.45
+  },
+  {
+   "n": 297,
+   "speaker": "Elif",
+   "en": "koridor: odaları birbirine bağlayan geçit.",
+   "ar": "الممر: ممر يصل بين الغرف.",
+   "start": 1096.8,
+   "end": 1100.56
+  },
+  {
+   "n": 298,
+   "speaker": "Elif",
+   "en": "sözlük: kelimelerin anlamını veren kaynak.",
+   "ar": "القاموس: مصدر يعطي معاني الكلمات.",
+   "start": 1100.91,
+   "end": 1105.19
+  },
+  {
+   "n": 299,
+   "speaker": "Elif",
+   "en": "panik: ani ve düşüncesiz korku.",
+   "ar": "الهلع: خوف مفاجئ يمنع التفكير.",
+   "start": 1105.54,
+   "end": 1108.98
+  },
+  {
+   "n": 300,
+   "speaker": "Elif",
+   "en": "adres: bir yerin yazılı konumu.",
+   "ar": "العنوان: موقع المكان مكتوباً.",
+   "start": 1109.33,
+   "end": 1112.77
+  },
+  {
+   "n": 301,
+   "speaker": "Elif",
+   "en": "Şimdi on cümle. Ben söylüyorum, siz tekrar edin.",
+   "ar": "الآن عشر جمل. أنا أقول، وأنتم تكرّرون.",
+   "start": 1113.77,
+   "end": 1118.85
+  },
+  {
+   "n": 302,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Tek kelime bilmiyorum, ama beş cümle öğrendim.",
+   "ar": "كرّروا: لا أعرف كلمة واحدة، لكني تعلمت خمس جمل.",
+   "start": 1122.85,
+   "end": 1127.85
+  },
+  {
+   "n": 303,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Anlamadım, tekrar eder misiniz?",
+   "ar": "كرّروا: لم أفهم، هل تعيدون؟",
+   "start": 1131.85,
+   "end": 1135.97
+  },
+  {
+   "n": 304,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Cümle senin, kelime onun.",
+   "ar": "كرّروا: الجملة لك، والكلمة له.",
+   "start": 1139.97,
+   "end": 1144.81
+  },
+  {
+   "n": 305,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Kısa cümle kur, sonra dur.",
+   "ar": "كرّروا: كوّن جملة قصيرة ثم توقف.",
+   "start": 1148.81,
+   "end": 1153.01
+  },
+  {
+   "n": 306,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bize ayırdığınız zaman için teşekkür ederim.",
+   "ar": "كرّروا: أشكركم على الوقت الذي منحتموني.",
+   "start": 1157.01,
+   "end": 1161.81
+  },
+  {
+   "n": 307,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Bilmiyorum, yarın yazarım.",
+   "ar": "كرّروا: لا أعرف، سأكتب غداً.",
+   "start": 1165.81,
+   "end": 1169.89
+  },
+  {
+   "n": 308,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Dil bilmemek ayıp değil, saklamak ayıp.",
+   "ar": "كرّروا: ألا تعرف اللغة ليس عيباً؛ العيب أن تخفيه.",
+   "start": 1173.89,
+   "end": 1179.13
+  },
+  {
+   "n": 309,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Alerjim var, bu yemeği yiyemem.",
+   "ar": "كرّروا: عندي حساسية، لا أستطيع أكل هذا الطعام.",
+   "start": 1183.13,
+   "end": 1187.65
+  },
+  {
+   "n": 310,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Adresi yazar mısınız?",
+   "ar": "كرّروا: هل تكتبون العنوان؟",
+   "start": 1191.65,
+   "end": 1195.49
+  },
+  {
+   "n": 311,
+   "speaker": "Elif",
+   "en": "Tekrar edin: Yurt dışında en değerli cümle en kısa cümledir.",
+   "ar": "كرّروا: في الخارج أغلى جملة هي أقصر جملة.",
+   "start": 1199.49,
+   "end": 1204.41
+  },
+  {
+   "n": 312,
+   "speaker": "Elif",
+   "en": "Şimdi kısa sorular. Cevabı duyacaksınız.",
+   "ar": "الآن أسئلة قصيرة. وستسمعون الجواب.",
+   "start": 1205.41,
+   "end": 1208.65
+  },
+  {
+   "n": 313,
+   "speaker": "Elif",
+   "en": "Kerem yurt dışında kaç gün kalacak ve yanında kim olacak?",
+   "ar": "وكم يوماً سيبقى كريم في الخارج ومن سيكون معه؟",
+   "start": 1209.0,
+   "end": 1214.28
+  },
+  {
+   "n": 314,
+   "speaker": "Elif",
+   "en": "Cevap: üç gün kalacak; yalnızca toplantıda tercümanı olacak.",
+   "ar": "الجواب: سيبقى ثلاثة أيام؛ وسيكون معه مترجم في الاجتماع فقط.",
+   "start": 1214.63,
+   "end": 1219.83
+  },
+  {
+   "n": 315,
+   "speaker": "Elif",
+   "en": "Hangi beş cümle yeterli?",
+   "ar": "وأي خمس جمل تكفي؟",
+   "start": 1220.18,
+   "end": 1222.34
+  },
+  {
+   "n": 316,
+   "speaker": "Elif",
+   "en": "Cevap: teşekkür, rica, özür, soru ve «anlamadım».",
+   "ar": "الجواب: الشكر، والرجاء، والاعتذار، والسؤال، و«لم أفهم».",
+   "start": 1222.69,
+   "end": 1229.25
+  },
+  {
+   "n": 317,
+   "speaker": "Elif",
+   "en": "Tercümanın işi ne, ne değil?",
+   "ar": "وما عمل المترجم وما ليس من عمله؟",
+   "start": 1229.6,
+   "end": 1232.72
+  },
+  {
+   "n": 318,
+   "speaker": "Elif",
+   "en": "Cevap: senin sözünü taşır; senin yerine konuşmaz.",
+   "ar": "الجواب: ينقل كلامك؛ ولا يتكلم بدلاً منك.",
+   "start": 1233.07,
+   "end": 1237.83
+  },
+  {
+   "n": 319,
+   "speaker": "Elif",
+   "en": "Yanlış telaffuz toplantıyı neden bozmadı?",
+   "ar": "ولماذا لم يفسد النطق الخاطئ الاجتماع؟",
+   "start": 1238.18,
+   "end": 1241.74
+  },
+  {
+   "n": 320,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü Kerem durmadı, güldü ve doğrusunu sordu; oda rahatladı.",
+   "ar": "الجواب: لأن كريم لم يتوقف، بل ضحك وسأل عن الصواب؛ فارتاح الجميع.",
+   "start": 1242.09,
+   "end": 1249.41
+  },
+  {
+   "n": 321,
+   "speaker": "Elif",
+   "en": "Son cümleyi neden onların dilinde söyledi?",
+   "ar": "ولماذا قال الجملة الأخيرة بلغتهم؟",
+   "start": 1249.76,
+   "end": 1252.92
+  },
+  {
+   "n": 322,
+   "speaker": "Elif",
+   "en": "Cevap: çünkü dinlediklerini göstermek istedi; ve cümleyi uçakta ezberlemişti.",
+   "ar": "الجواب: لأنه أراد أن يُظهر أنه سمعهم؛ وكان قد حفظ الجملة في الطائرة.",
+   "start": 1253.27,
+   "end": 1259.15
+  },
+  {
+   "n": 323,
+   "speaker": "Elif",
+   "en": "Bugünün dersi ne?",
+   "ar": "وما درس اليوم؟",
+   "start": 1259.5,
+   "end": 1261.38
+  },
+  {
+   "n": 324,
+   "speaker": "Elif",
+   "en": "Cevap: dil bilmemek ayıp değil, bilmemeyi saklamak ayıp.",
+   "ar": "الجواب: ألا تعرف اللغة ليس عيباً؛ العيب أن تخفي أنك لا تعرف.",
+   "start": 1261.73,
+   "end": 1266.89
+  },
+  {
+   "n": 325,
+   "speaker": "Elif",
+   "en": "Şimdi alıştırma zamanı.",
+   "ar": "الآن وقت التمرين.",
+   "start": 1267.89,
+   "end": 1270.09
+  },
+  {
+   "n": 326,
+   "speaker": "Elif",
+   "en": "Birinci alıştırma: bilmediğiniz bir dil için beş cümle seçin: teşekkür, rica, özür, soru, «anlamadım». Şimdi sıra sizde.",
+   "ar": "التمرين الأول: اختاروا خمس جمل للغة لا تعرفونها: شكر، ورجاء، واعتذار، وسؤال، و«لم أفهم». الآن دوركم.",
+   "start": 1276.09,
+   "end": 1289.81
+  },
+  {
+   "n": 327,
+   "speaker": "Elif",
+   "en": "İkinci alıştırma: «-madan duramamak» kalıbıyla bir cümle kurun. Şimdi sıra sizde.",
+   "ar": "التمرين الثاني: اكتبوا جملة بصيغة «لا أستطيع ألا». الآن دوركم.",
+   "start": 1295.81,
+   "end": 1302.37
+  },
+  {
+   "n": 328,
+   "speaker": "Elif",
+   "en": "Üçüncü alıştırma: «-dığı sürece» ile bir koşul, «-mış olmak» ile bir deneyim cümlesi yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الثالث: اكتبوا جملة شرط بصيغة «طالما»، وجملة خبرة بصيغة «قد فعل». الآن دوركم.",
+   "start": 1308.37,
+   "end": 1318.01
+  },
+  {
+   "n": 329,
+   "speaker": "Elif",
+   "en": "Dördüncü alıştırma: bir toplantıda tercümana söyleyeceğiniz nezaket cümlesini yazın. Şimdi sıra sizde.",
+   "ar": "التمرين الرابع: اكتبوا جملة لباقة تقولونها للمترجم في اجتماع. الآن دوركم.",
+   "start": 1324.01,
+   "end": 1332.41
+  },
+  {
+   "n": 330,
+   "speaker": "Elif",
+   "en": "Beşinci alıştırma: cevap veremediğiniz bir anı anlatın: ne dediniz, ne yapmadınız? Şimdi sıra sizde.",
+   "ar": "التمرين الخامس: احكوا لحظة لم تجيبوا فيها: ماذا قلتم، وماذا لم تفعلوا؟ الآن دوركم.",
+   "start": 1338.41,
+   "end": 1347.85
+  },
+  {
+   "n": 331,
+   "speaker": "Elif",
+   "en": "Bugün «Yurt Dışında» hikâyesini dinlediniz.",
+   "ar": "استمعتم اليوم إلى قصة «في الخارج».",
+   "start": 1348.2,
+   "end": 1351.24
+  },
+  {
+   "n": 332,
+   "speaker": "Elif",
+   "en": "Dil bilmemek ayıp değil; bilmemeyi saklamak ayıp.",
+   "ar": "ألا تعرف اللغة ليس عيباً؛ العيب أن تخفيه.",
+   "start": 1351.59,
+   "end": 1356.15
+  },
+  {
+   "n": 333,
+   "speaker": "Elif",
+   "en": "En değerli cümle en kısa cümledir: «anlamadım, tekrar eder misiniz?»",
+   "ar": "أغلى جملة هي أقصرها: «لم أفهم، هل تعيدون؟»",
+   "start": 1356.5,
+   "end": 1362.42
+  },
+  {
+   "n": 334,
+   "speaker": "Elif",
+   "en": "Gelecek bölümde Kerem ofise dönecek ve hiçbir şeyin yerinde olmadığını görecek.",
+   "ar": "في الحلقة القادمة سيعود كريم إلى المكتب ليجد أن لا شيء في مكانه.",
+   "start": 1362.77,
+   "end": 1369.13
+  },
+  {
+   "n": 335,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»ı dinlediğiniz için teşekkür ederim, beşinci seviye.",
+   "ar": "شكراً لاستماعكم إلى «توركجه كولاي»، المستوى المتقدم الأول.",
+   "start": 1369.48,
+   "end": 1373.76
+  },
+  {
+   "n": 336,
+   "speaker": "Elif",
+   "en": "Bu podcast, günlük videolarınızla birlikte ilerliyor.",
+   "ar": "هذا البودكاست يسير مع فيديوهاتكم اليومية.",
+   "start": 1374.11,
+   "end": 1378.15
+  },
+  {
+   "n": 337,
+   "speaker": "Elif",
+   "en": "Her gün videonuzu izleyin, cümlelerinizi öğrenin ve yüksek sesle konuşun.",
+   "ar": "شاهدوا فيديوكل يوم، وتعلّموا جملكم، وتحدثوا بصوت عالٍ.",
+   "start": 1378.5,
+   "end": 1384.46
+  },
+  {
+   "n": 338,
+   "speaker": "Elif",
+   "en": "Adım adım, gün gün Türkçe konuşacaksınız.",
+   "ar": "خطوة بخطوة، ويوماً بعد يوم، ستتحدثون التركية.",
+   "start": 1384.81,
+   "end": 1388.85
+  },
+  {
+   "n": 339,
+   "speaker": "Elif",
+   "en": "Alıştırmaya devam, gülümsemeye devam, yakında görüşürüz.",
+   "ar": "واصلوا التمرين، وواصلوا الابتسام، إلى اللقاء قريباً.",
+   "start": 1389.2,
+   "end": 1394.04
+  },
+  {
+   "n": 340,
+   "speaker": "Elif",
+   "en": "Son bir kez sloganımız: dinleyin, tekrarlayın, hatırlayın.",
+   "ar": "وللمرة الأخيرة شعارنا: استمعوا، وكرّروا، واحفظوا.",
+   "start": 1394.39,
+   "end": 1400.43
+  },
+  {
+   "n": 341,
+   "speaker": "Elif",
+   "en": "Dinleyin. Tekrarlayın. Hatırlayın.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1400.78,
+   "end": 1405.14
+  },
+  {
+   "n": 342,
+   "speaker": "Elif",
+   "en": "«Türkçe Kolay»da bir sonraki bölümde görüşürüz.",
+   "ar": "إلى الحلقة القادمة في «توركجه كولاي».",
+   "start": 1405.49,
+   "end": 1409.13
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 342,
+  "ver": "56ea582e",
+  "prefix": "tr-c1-ep12"
+ }
+}
