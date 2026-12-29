@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep11",
+ "order": 11,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Cevapsız",
+ "titleAr": "لا رد",
+ "durationSeconds": 1465.09,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 36304343,
+   "sha256": "1e043f5ef22dc89a83f1fd976d477b913e232773df22f51b2c9a5c6fa4a8046b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24829601,
+   "sha256": "93af84650d066553231f8268bb900fa9757be0fc24a280e7cd640067ee8c412f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 19719903,
+   "sha256": "8572a7a1936dda66baa974a82a2783822d70688e5cd05b13bbfbd1e0de90af36"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 342,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 342,
+  "ver": "7aae622a",
+  "prefix": "tr-c1-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 33194,
+ "arVttSha256": "738beaedd9ba18ace5cde0d9966cab7abb7296ff74ef5666d56a9e13fbbfef22",
+ "arabicLatinLines": []
+}
