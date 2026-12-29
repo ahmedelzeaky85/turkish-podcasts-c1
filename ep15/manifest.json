@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep15",
+ "order": 15,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "İşten Çıkarma",
+ "titleAr": "الإقالة",
+ "durationSeconds": 1363.01,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33974490,
+   "sha256": "58f901c53bdef1d4c4badaffaa80e565f686d40a52f5aeb812e14b8394c7dd8e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 23108260,
+   "sha256": "ceae3307e0465d79f95ca78c0e3f8287349c8f487fa83a70266f4c13f309b975"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18216801,
+   "sha256": "81e44ced3ecaa50cdb1205f19007ec02c3787ad3dfc0eb449cafbdf546466ac4"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 342,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 342,
+  "ver": "6d62e77a",
+  "prefix": "tr-c1-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 32315,
+ "arVttSha256": "ad8f42b06c7d95a8a915c49301de8461bc647de097c3d85683ae32cad1d4846b",
+ "arabicLatinLines": []
+}
