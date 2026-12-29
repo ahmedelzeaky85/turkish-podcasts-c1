@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep06",
+ "order": 6,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Yeni Gelen",
+ "titleAr": "الزميلة الجديدة",
+ "durationSeconds": 1446.09,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 35942136,
+   "sha256": "89fc16021ef9e8ff09f6fe75624db1bb1e074e2f7def0dfbcb8bd920a5a26ab2"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24543243,
+   "sha256": "093426a9640fd00c9bdde857cb6c63fb32ce75923cacb6bc0f5fa27723bd1e9a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 19466798,
+   "sha256": "cb5af925745f70d21d8d8402e696fd17680ba44316f8a2bcf28d7c299c37cf8c"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 346,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 346,
+  "ver": "c952db22",
+  "prefix": "tr-c1-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 34137,
+ "arVttSha256": "6eb2e44cde76e112cb927f487a8d554cec63deaf082b0d38ce0a3a2367b0f073",
+ "arabicLatinLines": []
+}
