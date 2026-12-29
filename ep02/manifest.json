@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep02",
+ "order": 2,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Karar",
+ "titleAr": "القرار",
+ "durationSeconds": 1320.3,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 32372566,
+   "sha256": "f9faa6edf4bae7e4b63b20f315a1ed21d4b3979982f67db9a62aacb13461a467"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22175014,
+   "sha256": "16d10ee7b0a6c7a867accfcd7913ad65e9eaed00c9d1aca4a776d6c70d5d8ed1"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17792251,
+   "sha256": "2da31c223493473fd9520050c2acfcdbd60c4344be0037dc23c0c8bc3e098427"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 289,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 289,
+  "ver": "150dc04e",
+  "prefix": "tr-c1-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 30857,
+ "arVttSha256": "261ba59b01aed9a75efb7182a3a0132c498b0ceae1b3b5cc110d93f3dbdcc43f",
+ "arabicLatinLines": []
+}
