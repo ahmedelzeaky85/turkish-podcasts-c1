@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep04",
+ "order": 4,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Gazeteci",
+ "titleAr": "الصحفية",
+ "durationSeconds": 1355.02,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33417820,
+   "sha256": "115c7c00469d3a7facd1d7b59a3677b0146be488c754ce162d9a5b73ba9afa74"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22864491,
+   "sha256": "ae84d8f3b908999d40eb52fe09cd877b70a16bfe9e8611d3491862d1193c1be9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 18136634,
+   "sha256": "906a35c2e51d00b426ff80279e5e9aad59c44cca976d63b22d16af2ddda1175e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 317,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 317,
+  "ver": "7afce857",
+  "prefix": "tr-c1-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 31850,
+ "arVttSha256": "1453ae13e500a2b2eb0071449ff1ff7707e1b44d9411af3467e8deb4551e2de6",
+ "arabicLatinLines": []
+}
