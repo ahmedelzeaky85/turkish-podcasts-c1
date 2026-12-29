@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep01",
+ "order": 1,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Yönetim",
+ "titleAr": "القيادة",
+ "durationSeconds": 1223.72,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 29660876,
+   "sha256": "b3fb1d1528a9f6fb4699b0fc982bbe139e7ca91e58d005f73a87ef0d0ef39cdf"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20408077,
+   "sha256": "d4c58dbc20afde26f385900b2123128b24aa94c4effb5524e18ad49597cf4c8f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 16377421,
+   "sha256": "0f17711a2631ffa661f06ce80fc0e9a319449adfca236b42ffb4b9c3ca7f435f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 267,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 267,
+  "ver": "2615445f",
+  "prefix": "tr-c1-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 28130,
+ "arVttSha256": "115a977dcfb01bfa41d03f3fc38f30a4f5aad606becb88ee73886e56830bfe35",
+ "arabicLatinLines": []
+}
