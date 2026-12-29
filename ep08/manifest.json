@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep08",
+ "order": 8,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Trende",
+ "titleAr": "في القطار",
+ "durationSeconds": 1430.14,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 35539156,
+   "sha256": "53ea3c9887a10cddf3e0373615322fe1f564f50fb88e8b10f33afc821e555538"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 24241362,
+   "sha256": "09f9febf7ab67dc57670a9e2cab7bf00044dfd28289184799a31b6f1519e14a7"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 19188680,
+   "sha256": "db25414e66e4d7b8f672bdc306ae57626f52f973171df7bcc8a5607153001efa"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 349,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 349,
+  "ver": "bec833d8",
+  "prefix": "tr-c1-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 33666,
+ "arVttSha256": "13f93ea4d3f48f65c4901a1df211ba83b149db277d170956253e04668e5971e5",
+ "arabicLatinLines": []
+}
