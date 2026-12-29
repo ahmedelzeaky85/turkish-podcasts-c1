@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep05",
+ "order": 5,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Sunum",
+ "titleAr": "المحاضرة",
+ "durationSeconds": 1343.85,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33121475,
+   "sha256": "0f58947e50115b6e34589027ed6a665c20f479d5d361b16b7ae3c87fd8154167"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22583514,
+   "sha256": "b8ca5022b195b8b8ea3a02f6bdd7fb0ff686938b03252ad68630079558bb7239"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17994149,
+   "sha256": "f91e31bbd365a21d3c11615c95100562ef76f51e2a7777fa4891360bcec59cf5"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 318,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 318,
+  "ver": "fd0d4b4e",
+  "prefix": "tr-c1-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 32212,
+ "arVttSha256": "eb4005dc4e9fa45ea577734eeaa20148060bb69b7061c66ae7ecda1493632bd0",
+ "arabicLatinLines": []
+}
