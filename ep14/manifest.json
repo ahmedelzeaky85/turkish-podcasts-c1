@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep14",
+ "order": 14,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Değerlendirme",
+ "titleAr": "التقييم",
+ "durationSeconds": 1344.59,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 33492987,
+   "sha256": "2bde67c757b811b7eafaa070e6039102d343fbced70b9eed0ff096c5985679af"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22708908,
+   "sha256": "e16b3c5961f446e9eb0094e5dda78f6c654455463d2c8166c39f978102263b5a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17932336,
+   "sha256": "87a494f0f44630c7d1b43af8878cc2c0efeb03c1d0274064f3c2cbba34a49461"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 340,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 340,
+  "ver": "5aa6ac01",
+  "prefix": "tr-c1-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 30808,
+ "arVttSha256": "70e96e7802469f880d2f630c162fd20ebd84c1d58599a4757efc2dc385d16960",
+ "arabicLatinLines": []
+}
