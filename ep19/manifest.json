@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep19",
+ "order": 19,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Geriye Bakış",
+ "titleAr": "المراجعة",
+ "durationSeconds": 1321.25,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 32770323,
+   "sha256": "9284db502a6e0e6adf8f55266671e80c10e192752925b2ea40d88ea5d1a9bf8e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22287157,
+   "sha256": "99aefb0ef7b98ec6d5f050b1a20643c97e2f72a1c423f42cde826957b124ea0e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17576090,
+   "sha256": "c4eade6a41f556bda6e39a5147f937c454a9cf7070d1f74765753944dd26a93e"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 330,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 330,
+  "ver": "b91956ae",
+  "prefix": "tr-c1-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 29897,
+ "arVttSha256": "a5e84c2a7a2b7b998bcf48bafac9ed98e53a9c20f1a710187cbdd6b222da659f",
+ "arabicLatinLines": []
+}
