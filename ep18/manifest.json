@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep18",
+ "order": 18,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Şikâyet",
+ "titleAr": "الشكوى",
+ "durationSeconds": 1330.39,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 32806056,
+   "sha256": "c18822f445dae05db2b935f6b09be15b3fe112eb6e7041dcdf444ed01be40a34"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22377044,
+   "sha256": "c77825c6b5ffaac59a96bd54502ea27bb60ba649683dfb093002b5ecb1af5cc7"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17724631,
+   "sha256": "1f70e8e790918a6cc8ec8589225596d320926dda266227278a7656b5b4896230"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 328,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 328,
+  "ver": "06d56da7",
+  "prefix": "tr-c1-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 30863,
+ "arVttSha256": "8bcc0c8cadb945a2bf77900215ca175baa5ade1b65a9c481043b60c816b82900",
+ "arabicLatinLines": []
+}
