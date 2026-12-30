@@ -1,0 +1,41 @@
+{
+ "id": "tr-c1-ep20",
+ "order": 20,
+ "level": "C1",
+ "language": "tr",
+ "titleEn": "Bana Yardım Edin",
+ "titleAr": "ساعدوني",
+ "durationSeconds": 1317.65,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 32647149,
+   "sha256": "a82696eee75d6bbbc69da55196bac738ab6c2367daf029ff4b0dd2aed37d4e1e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 22179135,
+   "sha256": "acc1a848f306b388d1865a31f71c26d0772fc709d1511ac46b518ed15779e320"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 17509931,
+   "sha256": "c5015fdaec08858a6e341c5f1de749eb2d45fa998be4683335ceaa050387b840"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 318,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/turkish-podcasts-c1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 318,
+  "ver": "e71b4eb5",
+  "prefix": "tr-c1-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 30124,
+ "arVttSha256": "d8f08c426c01f949d9d46ebf6c8b9acd0845974eac4289e7ca072f8b5dcfbb9c",
+ "arabicLatinLines": []
+}
